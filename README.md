@@ -4,6 +4,8 @@ A team IoT project that simulates a robot traveling between four inspection stat
 
 ## Dashboard
 
+![Smart Robot Control Center showing the robot inspecting Station B](dashboard.jpg)
+
 Monitor temperature, gas, obstacle status, battery level, and robot location. The dashboard supports **Go**, **Stop**, **Return Home**, and **Reset** and displays how the robot responds. The simulator prioritizes emergency halt, then low-battery return, then obstacle handling, then operator commands.
 
 ## Run locally
