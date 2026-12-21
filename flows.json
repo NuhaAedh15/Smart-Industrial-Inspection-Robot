@@ -1,6 +1,6 @@
 [
   {
-    "id": "621bb4f7652d8b78",
+    "id": "b0bd39f720442de9",
     "type": "tab",
     "label": "Flow 1 — Sensors & Safety Checks",
     "disabled": false,
@@ -22,6 +22,13 @@
     "disabled": false,
     "info": "",
     "env": []
+  },
+  {
+    "id": "d400000000000001",
+    "type": "tab",
+    "label": "Flow 4 — Operator Dashboard",
+    "disabled": false,
+    "info": "Native HTTP dashboard; no additional palette packages."
   },
   {
     "id": "0fbb16d083ae3386",
@@ -61,12 +68,13 @@
     "nodes": [
       "321d45f217a89bf4",
       "ce5dc3c415e0731f",
-      "ae3f22c897654375"
+      "ae3f22c897654375",
+      "357f6f7e970235b0"
     ],
     "x": 134,
     "y": 459,
     "w": 812,
-    "h": 82
+    "h": 142
   },
   {
     "id": "281df0ff7642f3ca",
@@ -84,11 +92,12 @@
       "2814dc63bb7de986",
       "bc81c392c0136bea",
       "e5391386195357b9",
-      "ed65a79e0805cada"
+      "ed65a79e0805cada",
+      "d500000000000001"
     ],
-    "x": 1034,
-    "y": 199,
-    "w": 592,
+    "x": 934,
+    "y": 139,
+    "w": 776,
     "h": 262
   },
   {
@@ -97,7 +106,9 @@
     "z": "ea5ad681ee12c6a3",
     "name": "Robot Timer and Test Buttons",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
       "55ede22d2d97de1f",
@@ -118,14 +129,16 @@
     "z": "ea5ad681ee12c6a3",
     "name": "Operator Command Input (MQTT in)",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
       "a5b0c1d2e3f40005",
       "a5b0c1d2e3f40006"
     ],
-    "x": 374,
-    "y": 559,
+    "x": 314,
+    "y": 619,
     "w": 552,
     "h": 82
   },
@@ -135,7 +148,9 @@
     "z": "ea5ad681ee12c6a3",
     "name": "Build and Publish (MQTT out)",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
       "a5b0c1d2e3f40002",
@@ -148,79 +163,85 @@
     ],
     "x": 1554,
     "y": 399,
-    "w": 592,
+    "w": 612,
     "h": 382
   },
   {
-    "id": "8304c1ef699880d7",
+    "id": "9e7e938ce7da7c41",
     "type": "group",
-    "z": "621bb4f7652d8b78",
+    "z": "b0bd39f720442de9",
     "name": "Manual Test Buttons",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
-      "519700c5f064ba87",
-      "4fdcb7c3e2d1601f",
-      "9def41d6fa962d32",
-      "7531a6771edccfe9",
-      "5a92e2821ffc34a7",
-      "502eec7bee38869a",
-      "9af0254816ad9a43",
-      "8465eb1a79e5b953",
-      "811a74298189bfed",
-      "971c92b62a5580d9",
-      "813ac847b4618351",
-      "797d2e604c6655cf",
-      "9e3ab69181b0b24d",
-      "3408157e946f82dd"
+      "05cb58ab9dfea59f",
+      "476e2b70f1e4d9a0",
+      "8af6ceb46216854d",
+      "69c1f643dd7b3e90",
+      "a46f8ebf8ddc3d9e",
+      "0bef736e6e1fcba8",
+      "54cce5a3725bb31d",
+      "0d2ec75d3894b6e3",
+      "f2f8dd01c893df16",
+      "4a4c9ae64f11bdf3",
+      "792ecb89f7aa2abd",
+      "79947322df4a8c28",
+      "47791d5490f64f2c",
+      "dd6da45d14854ba8"
     ],
-    "x": 34,
-    "y": 459,
+    "x": 54,
+    "y": 419,
     "w": 292,
     "h": 862
   },
   {
-    "id": "b1e6d3f58ac08f21",
+    "id": "6db1964021591111",
     "type": "group",
-    "z": "621bb4f7652d8b78",
+    "z": "b0bd39f720442de9",
     "name": "Automatic Sensor Simulation",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
-      "0a3c5d23061bd74d",
-      "83dca2c3c85b5428",
-      "e7b82410783a1747",
-      "83cf92b6277a8d95",
-      "a23e0dd5f03819f7",
-      "12585f82961be0ea",
-      "9af980b2c9d32cca",
-      "3870271b49b09356",
-      "6a56fd63d260190c",
-      "8d3bb6cbae744d86"
+      "02704fcd266f8fc2",
+      "00675402e84fbd0e",
+      "928adf3593b430f8",
+      "a05cb63a45e84d08",
+      "9e71da838d069666",
+      "1a16e912560c1b70",
+      "6c2be88011235d04",
+      "e83c6f379adac5da",
+      "13de0755d744b532",
+      "2c798f57297e0c8d"
     ],
-    "x": 14,
+    "x": 54,
     "y": 39,
     "w": 1372,
     "h": 262
   },
   {
-    "id": "799636d6bae912ef",
+    "id": "d79734f228d90cca",
     "type": "group",
-    "z": "621bb4f7652d8b78",
+    "z": "b0bd39f720442de9",
     "name": "Safety Checks",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
-      "e1be728e04988ecd",
-      "b17a121906fd9d2f",
-      "1ccbcbc44f6ad0cf",
-      "7810d49c4a389f4d",
-      "704f837befe29cfc",
-      "9ac37ace6ac11104",
-      "57d81c79b50c9b18"
+      "7bbf16bb427b7f0f",
+      "d8d39b9ccbfa71ce",
+      "98513ad758fd0f14",
+      "36d4df57aef0517f",
+      "3e3380ce244b6266",
+      "3091da6d06dd1fd0",
+      "e2ff10293922695d"
     ],
     "x": 1114,
     "y": 539,
@@ -233,17 +254,99 @@
     "z": "ea5ad681ee12c6a3",
     "name": "Robot Simulation",
     "style": {
-      "label": true
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
     },
     "nodes": [
       "63860c8091e99ed1",
       "1f012aad51c614b1",
       "b7f60beff5aa130c"
     ],
-    "x": 804,
-    "y": 99,
-    "w": 762,
-    "h": 222
+    "x": 884,
+    "y": 179,
+    "w": 722,
+    "h": 162
+  },
+  {
+    "id": "11d9db701b31277b",
+    "type": "group",
+    "z": "d400000000000001",
+    "name": "Receive Data from Control Center",
+    "style": {
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
+    },
+    "nodes": [
+      "d400000000000003",
+      "d400000000000004"
+    ],
+    "x": 44,
+    "y": 79,
+    "w": 417,
+    "h": 82
+  },
+  {
+    "id": "a29b7bfd9f8f0c6e",
+    "type": "group",
+    "z": "d400000000000001",
+    "name": "Dashboard Page (HTTP)",
+    "style": {
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
+    },
+    "nodes": [
+      "d400000000000005",
+      "d400000000000006",
+      "d400000000000007"
+    ],
+    "x": 34,
+    "y": 199,
+    "w": 692,
+    "h": 82
+  },
+  {
+    "id": "72297f9129ff55c8",
+    "type": "group",
+    "z": "d400000000000001",
+    "name": "Live Data API (HTTP)",
+    "style": {
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
+    },
+    "nodes": [
+      "d400000000000008",
+      "d400000000000009",
+      "d40000000000000a"
+    ],
+    "x": 34,
+    "y": 339,
+    "w": 682,
+    "h": 82
+  },
+  {
+    "id": "b0e4255ad098769a",
+    "type": "group",
+    "z": "d400000000000001",
+    "name": "Operator Command API (HTTP + MQTT out)",
+    "style": {
+      "label": true,
+      "stroke": "#3f93cf",
+      "color": "#3f93cf"
+    },
+    "nodes": [
+      "d40000000000000b",
+      "d40000000000000c",
+      "d40000000000000d",
+      "d40000000000000e"
+    ],
+    "x": 34,
+    "y": 479,
+    "w": 872,
+    "h": 162
   },
   {
     "id": "a5b0c1d2e3f40001",
@@ -305,10 +408,10 @@
     "sessionExpiry": ""
   },
   {
-    "id": "0a3c5d23061bd74d",
+    "id": "02704fcd266f8fc2",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Automatic Sensor Trigger",
     "props": [
       {
@@ -326,19 +429,19 @@
     "topic": "auto",
     "payload": "",
     "payloadType": "date",
-    "x": 180,
+    "x": 220,
     "y": 180,
     "wires": [
       [
-        "8d3bb6cbae744d86"
+        "2c798f57297e0c8d"
       ]
     ]
   },
   {
-    "id": "83dca2c3c85b5428",
+    "id": "00675402e84fbd0e",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Temperature Sensor",
     "func": "const r = Math.random() * 100;\nlet temperature;\nif (r < 96)      temperature = Math.floor(Math.random() * 31) + 20;\nelse if (r < 99) temperature = Math.floor(Math.random() * 15) + 51;\nelse             temperature = Math.floor(Math.random() * 15) + 66;\nmsg.payload = { temperature: temperature };\nreturn msg;",
     "outputs": 1,
@@ -347,20 +450,20 @@
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 900,
+    "x": 940,
     "y": 80,
     "wires": [
       [
-        "e7b82410783a1747",
-        "e1be728e04988ecd"
+        "928adf3593b430f8",
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "e7b82410783a1747",
+    "id": "928adf3593b430f8",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Temperature Readings",
     "active": false,
     "tosidebar": true,
@@ -370,15 +473,15 @@
     "targetType": "msg",
     "statusVal": "",
     "statusType": "auto",
-    "x": 1240,
+    "x": 1280,
     "y": 80,
     "wires": []
   },
   {
-    "id": "83cf92b6277a8d95",
+    "id": "a05cb63a45e84d08",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Gas Sensor",
     "func": "const r = Math.random() * 100;\nlet gas;\nif (r < 96)      gas = Math.floor(Math.random() * 50);\nelse if (r < 99) gas = Math.floor(Math.random() * 20) + 50;\nelse             gas = Math.floor(Math.random() * 31) + 70;\nmsg.payload = { gas: gas };\nreturn msg;",
     "outputs": 1,
@@ -387,20 +490,20 @@
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 870,
+    "x": 910,
     "y": 140,
     "wires": [
       [
-        "a23e0dd5f03819f7",
-        "e1be728e04988ecd"
+        "9e71da838d069666",
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "a23e0dd5f03819f7",
+    "id": "9e71da838d069666",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Gas Readings",
     "active": false,
     "tosidebar": true,
@@ -410,37 +513,37 @@
     "targetType": "msg",
     "statusVal": "",
     "statusType": "auto",
-    "x": 1220,
+    "x": 1260,
     "y": 140,
     "wires": []
   },
   {
-    "id": "12585f82961be0ea",
+    "id": "1a16e912560c1b70",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Obstacle Sensor",
-    "func": "let obstacle = Math.random() < 0.03;\nmsg.payload = { obstacle: obstacle };\nreturn msg;",
+    "func": "const state = global.get(\"robotState\") || \"HALTED\";\n\nconst obstacle = (state === \"MOVING\" || state === \"RETURNING\")\n    && Math.random() < 0.03;\n\nmsg.payload = { obstacle: obstacle };\n\nreturn msg;",
     "outputs": 1,
     "timeout": 0,
     "noerr": 0,
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 890,
+    "x": 930,
     "y": 200,
     "wires": [
       [
-        "9af980b2c9d32cca",
-        "e1be728e04988ecd"
+        "6c2be88011235d04",
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "9af980b2c9d32cca",
+    "id": "6c2be88011235d04",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Obstacle Readings",
     "active": false,
     "tosidebar": true,
@@ -450,15 +553,15 @@
     "targetType": "msg",
     "statusVal": "",
     "statusType": "auto",
-    "x": 1230,
+    "x": 1270,
     "y": 200,
     "wires": []
   },
   {
-    "id": "3870271b49b09356",
+    "id": "e83c6f379adac5da",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Battery Sensor",
     "func": "\nlet battery = global.get(\"batteryLevel\");\n\nif (battery === undefined) {\n    battery = 80;\n}\n\nlet state = global.get(\"robotState\") || \"HALTED\";\n\n// Battery decreases while moving\nif (state === \"MOVING\" || state === \"RETURNING\") {\n    battery = Math.max(0, battery - 1);\n}\n\n// Battery increases while charging\nelse if (state === \"CHARGING\") {\n    battery = Math.min(100, battery + 2);\n}\n\n// Save battery level\nglobal.set(\"batteryLevel\", battery);\n\nmsg.payload = {\n    battery: battery\n};\n\nreturn msg;\n",
     "outputs": 1,
@@ -467,20 +570,20 @@
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 880,
+    "x": 920,
     "y": 260,
     "wires": [
       [
-        "6a56fd63d260190c",
-        "e1be728e04988ecd"
+        "13de0755d744b532",
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "6a56fd63d260190c",
+    "id": "13de0755d744b532",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Battery Readings",
     "active": false,
     "tosidebar": true,
@@ -490,15 +593,15 @@
     "targetType": "msg",
     "statusVal": "",
     "statusType": "auto",
-    "x": 1230,
+    "x": 1270,
     "y": 260,
     "wires": []
   },
   {
-    "id": "e1be728e04988ecd",
+    "id": "7bbf16bb427b7f0f",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Collect Sensor Data",
     "func": "\nconst sensors = [\"temperature\", \"gas\", \"obstacle\", \"battery\"];\nconst payload = msg.payload;\nlet mode = context.get(\"mode\") || \"AUTO\";\n\n// Return to automatic mode\nif (payload === \"AUTO\") {\n    context.set(\"mode\", \"AUTO\");\n    context.set(\"received\", {});\n    context.set(\"sensorData\", {});\n    context.set(\"autoCycleId\", null);\n\n    node.status({\n        fill: \"green\",\n        shape: \"dot\",\n        text: \"AUTO\"\n    });\n\n    return null;\n}\n\n// Validate payload\nif (!payload || typeof payload !== \"object\" ||\n    Array.isArray(payload)) {\n    return null;\n}\n\nconst incoming = {};\n\nfor (const k of sensors) {\n    if (payload[k] !== undefined) {\n        incoming[k] = payload[k];\n    }\n}\n\nif (Object.keys(incoming).length === 0) {\n    return null;\n}\n\n// Valid sensor ranges\nconst ranges = {\n    temperature: [20, 80],\n    gas: [0, 100],\n    battery: [0, 100]\n};\n\n// Validate each value on its own\nconst rejected = [];\n\nfor (const k of Object.keys(incoming)) {\n\n    const v = incoming[k];\n\n    if (k === \"obstacle\") {\n        if (typeof v !== \"boolean\") rejected.push(k);\n        continue;\n    }\n\n    if (typeof v !== \"number\" || !Number.isFinite(v)) {\n        rejected.push(k);\n        continue;\n    }\n\n    const lo = ranges[k][0];\n    const hi = ranges[k][1];\n\n    if (v >= lo && v <= hi) continue;\n\n    // Keep critical readings above the simulated range at the maximum\n    if ((k === \"temperature\" || k === \"gas\") && v > hi) {\n        node.warn(k + \" \" + v + \" is above \" + hi + \", used \" + hi);\n        incoming[k] = hi;\n        continue;\n    }\n\n    rejected.push(k);\n}\n\nif (rejected.length) {\n    node.warn(\"Ignored invalid: \" + rejected.join(\", \"));\n    rejected.forEach(k => delete incoming[k]);\n}\n\nif (Object.keys(incoming).length === 0) {\n    node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"ignored: \" + rejected.join(\",\")\n    });\n    return null;\n}\n\nlet data = context.get(\"sensorData\") || {};\n\n// Manual sensor input\nif (msg.topic !== \"auto\") {\n\n    let bat = global.get(\"batteryLevel\");\n\n    if (bat === undefined) {\n        bat = 80;\n    }\n\n    data = Object.assign(\n        {\n            temperature: 25,\n            gas: 10,\n            obstacle: false,\n            battery: bat\n        },\n        data,\n        incoming\n    );\n\n    if (incoming.battery !== undefined) {\n        global.set(\"batteryLevel\", incoming.battery);\n    }\n\n    context.set(\"mode\", \"MANUAL\");\n    context.set(\"sensorData\", data);\n    context.set(\"received\", {});\n\n    node.status({\n        fill: \"blue\",\n        shape: \"dot\",\n        text: \"MANUAL\"\n    });\n\n    msg.payload = { ...data };\n\n    return msg;\n}\n\n// Update battery during manual mode\nif (mode === \"MANUAL\") {\n\n    if (incoming.battery === undefined) {\n        return null;\n    }\n\n    data.battery = incoming.battery;\n\n    context.set(\"sensorData\", data);\n\n    msg.payload = { ...data };\n\n    return msg;\n}\n\n// Automatic readings must belong to the same sensor cycle\nconst cycleId = msg.sensorCycleId;\n\nif (!Number.isFinite(cycleId)) {\n    node.warn(\"Ignored automatic sensor reading with no cycle ID\");\n    return null;\n}\n\nlet received = context.get(\"received\") || {};\nconst previousCycle = context.get(\"autoCycleId\");\n\n// Ignore delayed readings from older cycles\nif (previousCycle !== null &&\n    previousCycle !== undefined &&\n    cycleId < previousCycle) {\n    return null;\n}\n\n// Start collecting a new cycle\nif (cycleId !== previousCycle) {\n    data = {};\n    received = {};\n    context.set(\"autoCycleId\", cycleId);\n}\n\nObject.assign(data, incoming);\n\nfor (const k of Object.keys(incoming)) {\n    received[k] = true;\n}\n\ncontext.set(\"sensorData\", data);\ncontext.set(\"received\", received);\n\n// Send only when all four readings are collected\nif (sensors.every(k => received[k])) {\n\n    context.set(\"received\", {});\n\n    msg.payload = { ...data };\n\n    return msg;\n}\n\nreturn null;\n",
     "outputs": 1,
@@ -511,18 +614,18 @@
     "y": 700,
     "wires": [
       [
-        "b17a121906fd9d2f",
-        "1ccbcbc44f6ad0cf"
+        "d8d39b9ccbfa71ce",
+        "98513ad758fd0f14"
       ]
     ]
   },
   {
-    "id": "b17a121906fd9d2f",
+    "id": "d8d39b9ccbfa71ce",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Collect Sensor Data Readings",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -535,10 +638,10 @@
     "wires": []
   },
   {
-    "id": "519700c5f064ba87",
+    "id": "05cb58ab9dfea59f",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Manual Sensor Test",
     "props": [
       {
@@ -556,19 +659,19 @@
     "topic": "",
     "payload": "{\"temperature\":40,\"gas\":20,\"obstacle\":true,\"battery\":80}",
     "payloadType": "json",
-    "x": 210,
-    "y": 560,
+    "x": 230,
+    "y": 1180,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "4fdcb7c3e2d1601f",
+    "id": "476e2b70f1e4d9a0",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Resume AUTO",
     "props": [
       {
@@ -586,19 +689,19 @@
     "topic": "",
     "payload": "AUTO",
     "payloadType": "str",
-    "x": 220,
-    "y": 620,
+    "x": 240,
+    "y": 460,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "1ccbcbc44f6ad0cf",
+    "id": "98513ad758fd0f14",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Environmental Safety Check",
     "func": "let temperature = msg.payload.temperature;\nlet gas = msg.payload.gas;\n\nlet critical = [];\nlet warning = [];\n\n// level of each sensor (used later by the alert builder)\nlet levels = { temperature: \"NORMAL\", gas: \"NORMAL\" };\n\nif (gas >= 70) {\n    critical.push(\"GAS\");\n    levels.gas = \"CRITICAL\";\n} else if (gas >= 50) {\n    warning.push(\"GAS\");\n    levels.gas = \"WARNING\";\n}\n\nif (temperature > 65) {\n    critical.push(\"TEMPERATURE\");\n    levels.temperature = \"CRITICAL\";\n} else if (temperature > 50) {\n    warning.push(\"TEMPERATURE\");\n    levels.temperature = \"WARNING\";\n}\n\nmsg.sensorLevels = levels;\n\nif (critical.length > 0) {\n    msg.safetyStatus = \"CRITICAL\";\n    msg.safetyReason = \"CRITICAL \" + critical.join(\" + \");\n} else if (warning.length > 0) {\n    msg.safetyStatus = \"WARNING\";\n    msg.safetyReason = \"WARNING \" + warning.join(\" + \");\n} else {\n    msg.safetyStatus = \"NORMAL\";\n    msg.safetyReason = \"ALL NORMAL\";\n}\n\nreturn msg;",
     "outputs": 1,
@@ -611,18 +714,18 @@
     "y": 700,
     "wires": [
       [
-        "7810d49c4a389f4d",
-        "704f837befe29cfc"
+        "36d4df57aef0517f",
+        "3e3380ce244b6266"
       ]
     ]
   },
   {
-    "id": "7810d49c4a389f4d",
+    "id": "36d4df57aef0517f",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Environmental Safety Result",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -635,10 +738,10 @@
     "wires": []
   },
   {
-    "id": "704f837befe29cfc",
+    "id": "3e3380ce244b6266",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Safety Priority Check",
     "func": "\nlet battery = msg.payload.battery;\nlet obstacle = msg.payload.obstacle;\n\nif (battery <= 20) {\n    msg.batteryStatus = \"RETURN REQUIRED\";\n} else if (battery <= 30) {\n    msg.batteryStatus = \"WARNING\";\n} else {\n    msg.batteryStatus = \"NORMAL\";\n}\n\nif (msg.safetyStatus === \"CRITICAL\") {\n    msg.safetyAction = \"EMERGENCY HALT\";\n} else if (battery <= 20) {\n    msg.safetyAction = \"RETURNING\";\n} else if (obstacle === true) {\n    msg.safetyAction = \"HALTED\";\n} else {\n    msg.safetyAction = \"NO SAFETY OVERRIDE\";\n}\n\nreturn msg;\n",
     "outputs": 1,
@@ -651,18 +754,18 @@
     "y": 700,
     "wires": [
       [
-        "9ac37ace6ac11104",
-        "57d81c79b50c9b18"
+        "3091da6d06dd1fd0",
+        "e2ff10293922695d"
       ]
     ]
   },
   {
-    "id": "9ac37ace6ac11104",
+    "id": "3091da6d06dd1fd0",
     "type": "debug",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Safety Priority Result",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -675,10 +778,10 @@
     "wires": []
   },
   {
-    "id": "57d81c79b50c9b18",
+    "id": "e2ff10293922695d",
     "type": "link out",
-    "z": "621bb4f7652d8b78",
-    "g": "799636d6bae912ef",
+    "z": "b0bd39f720442de9",
+    "g": "d79734f228d90cca",
     "name": "Safety Decisions OUT",
     "mode": "link",
     "links": [
@@ -689,10 +792,10 @@
     "wires": []
   },
   {
-    "id": "9def41d6fa962d32",
+    "id": "8af6ceb46216854d",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Safe Sensor Test",
     "props": [
       {
@@ -710,19 +813,19 @@
     "topic": "",
     "payload": " {   \"temperature\": 40,   \"gas\": 20,   \"obstacle\": false,   \"battery\": 80 }",
     "payloadType": "json",
-    "x": 220,
-    "y": 680,
+    "x": 240,
+    "y": 520,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "7531a6771edccfe9",
+    "id": "69c1f643dd7b3e90",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Low Battery Test",
     "props": [
       {
@@ -740,19 +843,19 @@
     "topic": "",
     "payload": " {   \"temperature\": 40,   \"gas\": 20,   \"obstacle\": false,   \"battery\": 15 }",
     "payloadType": "json",
-    "x": 220,
-    "y": 500,
+    "x": 240,
+    "y": 1000,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "5a92e2821ffc34a7",
+    "id": "a46f8ebf8ddc3d9e",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Critical Gas Test",
     "props": [
       {
@@ -770,19 +873,19 @@
     "topic": "",
     "payload": "{\"temperature\":40,\"gas\":75,\"obstacle\":false,\"battery\":80}",
     "payloadType": "json",
-    "x": 220,
-    "y": 740,
+    "x": 240,
+    "y": 700,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "502eec7bee38869a",
+    "id": "0bef736e6e1fcba8",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Warning Battery Test",
     "props": [
       {
@@ -800,19 +903,19 @@
     "topic": "",
     "payload": "{\"temperature\":40,\"gas\":20,\"obstacle\":false,\"battery\":25}",
     "payloadType": "json",
-    "x": 210,
-    "y": 800,
+    "x": 230,
+    "y": 640,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "9af0254816ad9a43",
+    "id": "54cce5a3725bb31d",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Warning Sensor Test",
     "props": [
       {
@@ -830,19 +933,19 @@
     "topic": "",
     "payload": "{\"temperature\":55,\"gas\":55,\"obstacle\":false,\"battery\":80}",
     "payloadType": "json",
-    "x": 210,
-    "y": 860,
+    "x": 230,
+    "y": 580,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "8465eb1a79e5b953",
+    "id": "0d2ec75d3894b6e3",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Critical Temperature Test",
     "props": [
       {
@@ -860,19 +963,19 @@
     "topic": "",
     "payload": "{\"temperature\":70,\"gas\":20,\"obstacle\":false,\"battery\":80}",
     "payloadType": "json",
-    "x": 190,
-    "y": 920,
+    "x": 210,
+    "y": 760,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "811a74298189bfed",
+    "id": "f2f8dd01c893df16",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Invalid Sensor Test",
     "props": [
       {
@@ -890,19 +993,19 @@
     "topic": "",
     "payload": "{\"battery\":150}",
     "payloadType": "json",
-    "x": 210,
-    "y": 980,
+    "x": 230,
+    "y": 1060,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "971c92b62a5580d9",
+    "id": "4a4c9ae64f11bdf3",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Charging Emergency Test",
     "props": [
       {
@@ -920,19 +1023,19 @@
     "topic": "",
     "payload": "{\"temperature\":70,\"gas\":20,\"obstacle\":false,\"battery\":25}",
     "payloadType": "json",
-    "x": 190,
-    "y": 1040,
+    "x": 210,
+    "y": 880,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "813ac847b4618351",
+    "id": "792ecb89f7aa2abd",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Out of Range Test",
     "props": [
       {
@@ -950,19 +1053,19 @@
     "topic": "",
     "payload": "{\"temperature\":90,\"battery\":150}",
     "payloadType": "json",
-    "x": 210,
-    "y": 1100,
+    "x": 230,
+    "y": 1120,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "8d3bb6cbae744d86",
+    "id": "2c798f57297e0c8d",
     "type": "function",
-    "z": "621bb4f7652d8b78",
-    "g": "b1e6d3f58ac08f21",
+    "z": "b0bd39f720442de9",
+    "g": "6db1964021591111",
     "name": "Tag Automatic Sensor Cycle",
     "func": "msg.sensorCycleId = Number(msg.payload);\nreturn msg;",
     "outputs": 1,
@@ -971,22 +1074,22 @@
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 500,
+    "x": 540,
     "y": 180,
     "wires": [
       [
-        "83dca2c3c85b5428",
-        "83cf92b6277a8d95",
-        "12585f82961be0ea",
-        "3870271b49b09356"
+        "00675402e84fbd0e",
+        "a05cb63a45e84d08",
+        "1a16e912560c1b70",
+        "e83c6f379adac5da"
       ]
     ]
   },
   {
-    "id": "797d2e604c6655cf",
+    "id": "79947322df4a8c28",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Combined Critical Test",
     "props": [
       {
@@ -1004,19 +1107,19 @@
     "topic": "",
     "payload": " {     \"temperature\": 70,     \"gas\": 75,     \"obstacle\": true,     \"battery\": 15 }",
     "payloadType": "json",
-    "x": 200,
-    "y": 1160,
+    "x": 220,
+    "y": 820,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "9e3ab69181b0b24d",
+    "id": "47791d5490f64f2c",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Safe Low Battery Test",
     "props": [
       {
@@ -1034,19 +1137,19 @@
     "topic": "",
     "payload": " {     \"temperature\": 40,     \"gas\": 20,     \"obstacle\": false,     \"battery\": 15 }",
     "payloadType": "json",
-    "x": 200,
-    "y": 1220,
+    "x": 220,
+    "y": 1240,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
   {
-    "id": "3408157e946f82dd",
+    "id": "dd6da45d14854ba8",
     "type": "inject",
-    "z": "621bb4f7652d8b78",
-    "g": "8304c1ef699880d7",
+    "z": "b0bd39f720442de9",
+    "g": "9e7e938ce7da7c41",
     "name": "Obstacle Test",
     "props": [
       {
@@ -1064,11 +1167,11 @@
     "topic": "",
     "payload": " {   \"temperature\": 40,   \"gas\": 20,   \"obstacle\": true,   \"battery\": 80 }",
     "payloadType": "json",
-    "x": 230,
-    "y": 1280,
+    "x": 250,
+    "y": 940,
     "wires": [
       [
-        "e1be728e04988ecd"
+        "7bbf16bb427b7f0f"
       ]
     ]
   },
@@ -1117,7 +1220,7 @@
         "vt": "str"
       }
     ],
-    "repeat": "20",
+    "repeat": "1",
     "crontab": "",
     "once": false,
     "onceDelay": 0.1,
@@ -1138,15 +1241,15 @@
     "z": "ea5ad681ee12c6a3",
     "g": "1c093ff3f7825b98",
     "name": "Robot Route Simulator",
-    "func": "\nconst stations = [\n    \"Station A\",\n    \"Station B\",\n    \"Station C\",\n    \"Station D\"\n];\n\nlet index = context.get(\"stationIndex\") ?? 0;\nlet state = context.get(\"robotState\") || \"HALTED\";\nlet pausedState = context.get(\"pausedState\") || \"MOVING\";\n\nlet critical = context.get(\"critical\") ?? false;\nlet obstacle = context.get(\"obstacle\") ?? false;\nlet battery = context.get(\"battery\") ?? 80;\nlet lowBatteryReturn = context.get(\"lowBatteryReturn\") ?? false;\n\nlet readings = context.get(\"readings\") || {\n    temperature: null,\n    gas: null,\n    obstacle: false,\n    battery: battery\n};\n\nlet emergencyReason = context.get(\"emergencyReason\") || \"CRITICAL CONDITION\";\nlet haltedBy = context.get(\"haltedBy\") || \"\";\nlet lastCommand = context.get(\"lastCommand\") || \"NONE\";\nlet commandResult = context.get(\"commandResult\") || \"\";\nlet commandTime = context.get(\"commandTime\") || null;\nlet lastSafetyAt = context.get(\"lastSafetyAt\") ?? 0;\n\n// Check whether sensor information is fresh\nconst SENSOR_MAX_AGE_MS = 15000;\n\nfunction hasFreshSafetyData() {\n    return Number.isFinite(lastSafetyAt) &&\n        lastSafetyAt > 0 &&\n        Date.now() >= lastSafetyAt &&\n        Date.now() - lastSafetyAt <= SENSOR_MAX_AGE_MS &&\n        Number.isFinite(readings.temperature) &&\n        Number.isFinite(readings.gas) &&\n        Number.isFinite(readings.battery) &&\n        typeof readings.obstacle === \"boolean\";\n}\n\nlet command = msg.payload;\nlet result = null;\n\n// Receive safety decisions\nif (msg.safetyAction !== undefined) {\n\n    const d = msg.payload;\n\n    if (!d ||\n        !Number.isFinite(d.temperature) ||\n        !Number.isFinite(d.gas) ||\n        !Number.isFinite(d.battery) ||\n        typeof d.obstacle !== \"boolean\" ||\n        d.temperature < 20 ||\n        d.temperature > 80 ||\n        d.gas < 0 ||\n        d.gas > 100 ||\n        d.battery < 0 ||\n        d.battery > 100 ||\n        ![\"NORMAL\", \"WARNING\", \"CRITICAL\"].includes(msg.safetyStatus)) {\n\n        node.warn(\"Ignored incomplete or invalid safety data\");\n        return null;\n    }\n\n    lastSafetyAt = Date.now();\n\n    critical = msg.safetyStatus === \"CRITICAL\";\n    obstacle = d.obstacle === true;\n    battery = d.battery;\n\n    global.set(\"batteryLevel\", battery);\n\n    readings = {\n        temperature: d.temperature,\n        gas: d.gas,\n        obstacle: obstacle,\n        battery: battery\n    };\n\n    if (critical) {\n\n        // Remember the interrupted activity\n        if (state !== \"EMERGENCY HALT\") {\n\n            if ([\"MOVING\", \"INSPECTING\", \"RETURNING\", \"CHARGING\"].includes(state)) {\n                pausedState = state;\n            }\n            else if (![\"MOVING\", \"INSPECTING\", \"RETURNING\", \"CHARGING\"].includes(pausedState)) {\n                pausedState = \"MOVING\";\n            }\n        }\n\n        state = \"EMERGENCY HALT\";\n        emergencyReason = msg.safetyReason || \"CRITICAL CONDITION\";\n    }\n\n    else if (state === \"EMERGENCY HALT\") {\n        // Stay halted until a valid RESET\n    }\n\n    else if (battery <= 20) {\n\n        lowBatteryReturn = true;\n        state = index === 0 ? \"CHARGING\" : \"RETURNING\";\n    }\n\n    else if (lowBatteryReturn) {\n\n        if (state === \"CHARGING\" && battery > 30) {\n\n            lowBatteryReturn = false;\n            pausedState = \"MOVING\";\n            state = \"HALTED\";\n        }\n        else if (state !== \"CHARGING\") {\n            state = \"RETURNING\";\n        }\n    }\n\n    else if (obstacle &&\n        (state === \"MOVING\" ||\n         state === \"INSPECTING\" ||\n         state === \"RETURNING\")) {\n\n        pausedState = state;\n        state = \"HALTED\";\n        haltedBy = \"OBSTACLE\";\n    }\n}\n\n// RESET\nelse if (command === \"RESET\") {\n\n    if (state !== \"EMERGENCY HALT\") {\n        result = \"REJECTED: robot is not in EMERGENCY HALT\";\n    }\n\n    else if (critical) {\n        result = \"REJECTED: critical condition still active\";\n    }\n\n    else if (!hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else {\n\n        if (battery <= 20 || lowBatteryReturn) {\n\n            lowBatteryReturn = true;\n            state = index === 0 ? \"CHARGING\" : \"RETURNING\";\n        }\n        else {\n            state = \"HALTED\";\n        }\n\n        result = \"ACCEPTED\";\n    }\n}\n\n// STOP\nelse if (command === \"STOP\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (lowBatteryReturn) {\n        result = \"REJECTED: low-battery return cannot be overridden\";\n    }\n\n    else {\n\n        if (state !== \"HALTED\") {\n            pausedState = state;\n        }\n\n        state = \"HALTED\";\n        haltedBy = \"STOP\";\n        result = \"ACCEPTED\";\n    }\n}\n\n// HOME\nelse if (command === \"HOME\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (obstacle) {\n        result = \"REJECTED: obstacle detected\";\n    }\n\n    else if (index !== 0 && !hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else {\n\n        state = index === 0 ? \"CHARGING\" : \"RETURNING\";\n        result = \"ACCEPTED\";\n    }\n}\n\n// GO\nelse if (command === \"GO\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (!hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else if (lowBatteryReturn) {\n        result = \"REJECTED: low-battery return in progress\";\n    }\n\n    else if (battery <= 20) {\n        result = \"REJECTED: battery too low (20% or less)\";\n    }\n\n    else if (obstacle) {\n        result = \"REJECTED: obstacle detected\";\n    }\n\n    else if (state === \"HALTED\") {\n\n        if (pausedState === \"CHARGING\") {\n\n            if (battery <= 30) {\n                result = \"REJECTED: still charging (battery must exceed 30%)\";\n            }\n            else {\n                state = \"MOVING\";\n            }\n        }\n        else {\n\n            state = [\"MOVING\", \"INSPECTING\", \"RETURNING\"]\n                .includes(pausedState) ? pausedState : \"MOVING\";\n        }\n\n        if (result === null) {\n            result = \"ACCEPTED\";\n        }\n    }\n\n    else if (state === \"CHARGING\" && battery > 30) {\n\n        index = 0;\n        state = \"MOVING\";\n        result = \"ACCEPTED\";\n    }\n\n    else if (state === \"CHARGING\") {\n        result = \"REJECTED: still charging (battery must exceed 30%)\";\n    }\n\n    else {\n        result = \"IGNORED: robot is already running\";\n    }\n}\n\n// Invalid MQTT command\nelse if (command === \"INVALID\") {\n\n    result = \"REJECTED: invalid command\";\n}\n\n// Movement and safety heartbeat\nelse if (command === \"TICK\" || command === \"HEARTBEAT\") {\n\n    // Stop normal movement when sensor data is lost\n    if (!hasFreshSafetyData() &&\n        !lowBatteryReturn &&\n        [\"MOVING\", \"INSPECTING\", \"RETURNING\"].includes(state)) {\n\n        pausedState = state;\n        state = \"HALTED\";\n        haltedBy = \"SENSOR TIMEOUT\";\n    }\n\n    if (command === \"TICK\" && state === \"MOVING\") {\n\n        index = Math.min(index + 1, 3);\n        state = \"INSPECTING\";\n    }\n\n    else if (command === \"TICK\" && state === \"INSPECTING\") {\n\n        state = index === 3 ? \"RETURNING\" : \"MOVING\";\n    }\n\n    else if (command === \"TICK\" && state === \"RETURNING\") {\n\n        index = 0;\n        state = \"CHARGING\";\n    }\n}\n\n// Clear halt reason when robot is not halted\nif (state !== \"HALTED\") {\n    haltedBy = \"\";\n}\n\n// Save command result and time\nif (result !== null) {\n\n    lastCommand = command;\n    commandResult = result;\n    commandTime = new Date().toISOString();\n}\n\n// Build status message\nlet haltReason = \"\";\nlet statusText = state;\n\nif (state === \"EMERGENCY HALT\") {\n\n    haltReason = emergencyReason;\n\n    statusText = critical\n        ? \"EMERGENCY HALT — \" + emergencyReason\n        : \"EMERGENCY HALT — hazard cleared, RESET required\";\n}\n\nelse if (state === \"HALTED\") {\n\n    if (obstacle) {\n\n        haltReason = \"OBSTACLE DETECTED\";\n        statusText = \"HALTED — OBSTACLE DETECTED\";\n    }\n\n    else if (haltedBy === \"OBSTACLE\") {\n\n        haltReason = \"OBSTACLE CLEARED\";\n        statusText = \"HALTED — OBSTACLE CLEARED, GO to resume\";\n    }\n\n    else if (haltedBy === \"SENSOR TIMEOUT\") {\n\n        haltReason = \"SENSOR DATA LOST\";\n\n        statusText = hasFreshSafetyData()\n            ? \"HALTED — DATA RESTORED, GO to resume\"\n            : \"HALTED — SENSOR DATA LOST, waiting for readings\";\n    }\n\n    else if (haltedBy === \"STOP\") {\n\n        haltReason = \"STOPPED BY OPERATOR\";\n        statusText = \"HALTED — STOPPED BY OPERATOR\";\n    }\n\n    else {\n\n        haltReason = \"WAITING FOR GO\";\n        statusText = \"HALTED — WAITING FOR GO\";\n    }\n}\n\nelse if (state === \"RETURNING\") {\n\n    statusText = lowBatteryReturn\n        ? \"RETURNING — LOW BATTERY\"\n        : \"RETURNING — TO STATION A\";\n}\n\nelse if (state === \"CHARGING\") {\n\n    statusText = lowBatteryReturn\n        ? \"CHARGING — LOW BATTERY, GO allowed above 30%\"\n        : \"CHARGING\";\n}\n\n// Save robot context\ncontext.set(\"stationIndex\", index);\ncontext.set(\"robotState\", state);\nglobal.set(\"robotState\", state);\n\ncontext.set(\"pausedState\", pausedState);\ncontext.set(\"critical\", critical);\ncontext.set(\"obstacle\", obstacle);\ncontext.set(\"battery\", battery);\ncontext.set(\"lowBatteryReturn\", lowBatteryReturn);\n\ncontext.set(\"emergencyReason\", emergencyReason);\ncontext.set(\"haltedBy\", haltedBy);\ncontext.set(\"lastCommand\", lastCommand);\ncontext.set(\"commandResult\", commandResult);\ncontext.set(\"commandTime\", commandTime);\ncontext.set(\"lastSafetyAt\", lastSafetyAt);\ncontext.set(\"readings\", readings);\n\n// Sensor readings for MQTT\nmsg.readings = readings;\n\n// Robot state for MQTT and Dashboard\nmsg.payload = {\n    location: stations[index],\n    state: state,\n    statusText: statusText,\n    haltReason: haltReason,\n    lastCommand: lastCommand,\n    commandResult: commandResult,\n    commandTime: commandTime,\n    lowBatteryReturn: lowBatteryReturn,\n    sensorFresh: hasFreshSafetyData(),\n    lastSensorAt: lastSafetyAt > 0\n        ? new Date(lastSafetyAt).toISOString()\n        : null\n};\n\nreturn msg;\n",
+    "func": "\nconst stations = [\n    \"Station A\",\n    \"Station B\",\n    \"Station C\",\n    \"Station D\"\n];\n\nlet index = context.get(\"stationIndex\") ?? 0;\nlet state = context.get(\"robotState\") || \"HALTED\";\nlet pausedState = context.get(\"pausedState\") || \"MOVING\";\n\n// The station index is the last confirmed station, not the dock position.\nlet atDock = context.get(\"atDock\") ?? (index === 0 &&\n    ![\"MOVING\", \"RETURNING\"].includes(state));\n\nlet critical = context.get(\"critical\") ?? false;\nlet obstacle = context.get(\"obstacle\") ?? false;\nlet battery = context.get(\"battery\") ?? 80;\nlet lowBatteryReturn = context.get(\"lowBatteryReturn\") ?? false;\n\nlet readings = context.get(\"readings\") || {\n    temperature: null,\n    gas: null,\n    obstacle: false,\n    battery: battery\n};\n\nlet emergencyReason = context.get(\"emergencyReason\") || \"CRITICAL CONDITION\";\nlet haltedBy = context.get(\"haltedBy\") || \"\";\nlet lastCommand = context.get(\"lastCommand\") || \"NONE\";\nlet commandResult = context.get(\"commandResult\") || \"\";\nlet commandTime = context.get(\"commandTime\") || null;\nlet commandId = context.get(\"commandIdV5\") || null;\nlet lastSafetyAt = context.get(\"lastSafetyAt\") ?? 0;\n\n// Check whether sensor information is fresh\nconst SENSOR_MAX_AGE_MS = 15000;\n\nfunction hasFreshSafetyData() {\n    return Number.isFinite(lastSafetyAt) &&\n        lastSafetyAt > 0 &&\n        Date.now() >= lastSafetyAt &&\n        Date.now() - lastSafetyAt <= SENSOR_MAX_AGE_MS &&\n        Number.isFinite(readings.temperature) &&\n        Number.isFinite(readings.gas) &&\n        Number.isFinite(readings.battery) &&\n        typeof readings.obstacle === \"boolean\";\n}\n\n// Each movement or inspection phase takes 20 seconds of active time.\nconst PHASE_MS = 20000;\nconst activeStates = [\"MOVING\", \"INSPECTING\", \"RETURNING\"];\nconst now = Date.now();\nlet phaseKind = context.get(\"phaseKindV3\") || \"\";\nlet phaseElapsed = context.get(\"phaseElapsedV3\") ?? 0;\nlet phaseLastAt = context.get(\"phaseLastAtV3\") ?? now;\n\nif (activeStates.includes(state)) {\n    if (phaseKind !== state) {\n        phaseKind = state;\n        phaseElapsed = 0;\n    } else {\n        // Do not jump ahead after a long process or computer suspension.\n        const delta = Math.max(0, Math.min(now - phaseLastAt, 2500));\n        phaseElapsed = Math.min(PHASE_MS, phaseElapsed + delta);\n    }\n}\n\nlet command = msg.payload;\nlet result = null;\n\n// Receive safety decisions\nif (msg.safetyAction !== undefined) {\n\n    const d = msg.payload;\n\n    if (!d ||\n        !Number.isFinite(d.temperature) ||\n        !Number.isFinite(d.gas) ||\n        !Number.isFinite(d.battery) ||\n        typeof d.obstacle !== \"boolean\" ||\n        d.temperature < 20 ||\n        d.temperature > 80 ||\n        d.gas < 0 ||\n        d.gas > 100 ||\n        d.battery < 0 ||\n        d.battery > 100 ||\n        ![\"NORMAL\", \"WARNING\", \"CRITICAL\"].includes(msg.safetyStatus)) {\n\n        node.warn(\"Ignored incomplete or invalid safety data\");\n        return null;\n    }\n\n    lastSafetyAt = Date.now();\n\n    critical = msg.safetyStatus === \"CRITICAL\";\n    obstacle = d.obstacle === true;\n    battery = d.battery;\n\n    global.set(\"batteryLevel\", battery);\n\n    readings = {\n        temperature: d.temperature,\n        gas: d.gas,\n        obstacle: obstacle,\n        battery: battery\n    };\n\n    if (critical) {\n\n        // Remember the interrupted activity\n        if (state !== \"EMERGENCY HALT\") {\n\n            if ([\"MOVING\", \"INSPECTING\", \"RETURNING\", \"CHARGING\"].includes(state)) {\n                pausedState = state;\n            }\n            else if (![\"MOVING\", \"INSPECTING\", \"RETURNING\", \"CHARGING\"].includes(pausedState)) {\n                pausedState = \"MOVING\";\n            }\n        }\n\n        state = \"EMERGENCY HALT\";\n        emergencyReason = msg.safetyReason || \"CRITICAL CONDITION\";\n    }\n\n    else if (state === \"EMERGENCY HALT\") {\n        // Stay halted until a valid RESET\n    }\n\n    else if (battery <= 20) {\n\n        lowBatteryReturn = true;\n        state = atDock ? \"CHARGING\" : \"RETURNING\";\n    }\n\n    else if (lowBatteryReturn) {\n\n        if (state === \"CHARGING\" && battery > 30) {\n\n            lowBatteryReturn = false;\n            pausedState = \"MOVING\";\n            state = \"HALTED\";\n        }\n        else if (state !== \"CHARGING\") {\n            state = \"RETURNING\";\n        }\n    }\n\n    else if (obstacle &&\n        (state === \"MOVING\" ||\n         state === \"INSPECTING\" ||\n         state === \"RETURNING\")) {\n\n        pausedState = state;\n        state = \"HALTED\";\n        haltedBy = \"OBSTACLE\";\n    }\n}\n\n// RESET\nelse if (command === \"RESET\") {\n\n    if (state !== \"EMERGENCY HALT\") {\n        result = \"REJECTED: robot is not in EMERGENCY HALT\";\n    }\n\n    else if (critical) {\n        result = \"REJECTED: critical condition still active\";\n    }\n\n    else if (!hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else {\n\n        if (battery <= 20 || lowBatteryReturn) {\n\n            lowBatteryReturn = true;\n            state = atDock ? \"CHARGING\" : \"RETURNING\";\n        }\n        else {\n            state = \"HALTED\";\n        }\n\n        result = \"ACCEPTED\";\n    }\n}\n\n// STOP\nelse if (command === \"STOP\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (lowBatteryReturn) {\n        result = \"REJECTED: low-battery return cannot be overridden\";\n    }\n\n    else {\n\n        if (state !== \"HALTED\") {\n            pausedState = state;\n        }\n\n        state = \"HALTED\";\n        haltedBy = \"STOP\";\n        result = \"ACCEPTED\";\n    }\n}\n\n// HOME\nelse if (command === \"HOME\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (obstacle) {\n        result = \"REJECTED: obstacle detected\";\n    }\n\n    else if (!atDock && !hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else {\n\n        state = atDock ? \"CHARGING\" : \"RETURNING\";\n        result = \"ACCEPTED\";\n    }\n}\n\n// GO\nelse if (command === \"GO\") {\n\n    if (state === \"EMERGENCY HALT\") {\n        result = \"REJECTED: EMERGENCY HALT active (use RESET)\";\n    }\n\n    else if (!hasFreshSafetyData()) {\n        result = \"REJECTED: waiting for fresh sensor data\";\n    }\n\n    else if (lowBatteryReturn) {\n        result = \"REJECTED: low-battery return in progress\";\n    }\n\n    else if (battery <= 20) {\n        result = \"REJECTED: battery too low (20% or less)\";\n    }\n\n    else if (obstacle) {\n        result = \"REJECTED: obstacle detected\";\n    }\n\n    else if (state === \"HALTED\") {\n\n        if (pausedState === \"CHARGING\") {\n\n            if (battery <= 30) {\n                result = \"REJECTED: charging paused; send HOME to resume charging until battery exceeds 30%\";\n            }\n            else {\n                state = index === 0 ? \"INSPECTING\" : \"MOVING\";\n            }\n        }\n        else {\n\n            // Inspect A at the start of a route, but resume a paused outbound leg.\n            state = atDock\n                ? \"INSPECTING\"\n                : ([\"MOVING\", \"INSPECTING\", \"RETURNING\"]\n                    .includes(pausedState) ? pausedState : \"MOVING\");\n        }\n\n        if (result === null) {\n            result = \"ACCEPTED\";\n        }\n    }\n\n    else if (state === \"CHARGING\" && battery > 30) {\n\n        index = 0;\n        atDock = true;\n\n        // Inspect Station A before leaving the charging dock.\n        state = \"INSPECTING\";\n        result = \"ACCEPTED\";\n    }\n\n    else if (state === \"CHARGING\") {\n        result = \"REJECTED: still charging (battery must exceed 30%)\";\n    }\n\n    else {\n        result = \"IGNORED: robot is already running\";\n    }\n}\n\n// Invalid MQTT command\nelse if (command === \"INVALID\") {\n\n    result = \"REJECTED: invalid command\";\n}\n\n// Movement and safety heartbeat\nelse if (command === \"TICK\" || command === \"HEARTBEAT\") {\n\n    // Stop normal movement when sensor data is lost\n    if (!hasFreshSafetyData() &&\n        !lowBatteryReturn &&\n        [\"MOVING\", \"INSPECTING\", \"RETURNING\"].includes(state)) {\n\n        pausedState = state;\n        state = \"HALTED\";\n        haltedBy = \"SENSOR TIMEOUT\";\n    }\n\n    if (command === \"TICK\" && state === \"MOVING\" && phaseElapsed >= PHASE_MS) {\n\n        index = Math.min(index + 1, 3);\n        state = \"INSPECTING\";\n    }\n\n    else if (command === \"TICK\" && state === \"INSPECTING\" && phaseElapsed >= PHASE_MS) {\n\n        state = index === 3 ? \"RETURNING\" : \"MOVING\";\n        atDock = false;\n    }\n\n    else if (command === \"TICK\" && state === \"RETURNING\" && phaseElapsed >= PHASE_MS) {\n\n        index = 0;\n        atDock = true;\n        state = \"CHARGING\";\n    }\n}\n\n// Preserve elapsed time during HALTED and EMERGENCY HALT.\n// Starting a different active phase resets its clock.\nif (activeStates.includes(state)) {\n    if (phaseKind !== state) {\n        phaseKind = state;\n        phaseElapsed = 0;\n    }\n} else if (state === \"CHARGING\") {\n    phaseKind = \"\";\n    phaseElapsed = 0;\n}\ncontext.set(\"phaseKindV3\", phaseKind);\ncontext.set(\"phaseElapsedV3\", phaseElapsed);\ncontext.set(\"phaseLastAtV3\", now);\n\n// Clear halt reason when robot is not halted\nif (state !== \"HALTED\") {\n    haltedBy = \"\";\n}\n\n// Save command result and time\nif (result !== null) {\n\n    lastCommand = command;\n    commandResult = result;\n    commandTime = new Date().toISOString();\n    commandId = msg.commandId || null;\n}\n\n// Build status message\nlet haltReason = \"\";\nlet statusText = state;\n\nif (state === \"EMERGENCY HALT\") {\n\n    haltReason = emergencyReason;\n\n    statusText = critical\n        ? \"EMERGENCY HALT — \" + emergencyReason\n        : \"EMERGENCY HALT — hazard cleared, RESET required\";\n}\n\nelse if (state === \"HALTED\") {\n\n    if (obstacle) {\n\n        haltReason = \"OBSTACLE DETECTED\";\n        statusText = \"HALTED — OBSTACLE DETECTED\";\n    }\n\n    else if (haltedBy === \"OBSTACLE\") {\n\n        haltReason = \"OBSTACLE CLEARED\";\n        statusText = \"HALTED — OBSTACLE CLEARED, GO to resume\";\n    }\n\n    else if (haltedBy === \"SENSOR TIMEOUT\") {\n\n        haltReason = \"SENSOR DATA LOST\";\n\n        statusText = hasFreshSafetyData()\n            ? \"HALTED — DATA RESTORED, GO to resume\"\n            : \"HALTED — SENSOR DATA LOST, waiting for readings\";\n    }\n\n    else if (haltedBy === \"STOP\") {\n\n        haltReason = \"STOPPED BY OPERATOR\";\n        statusText = \"HALTED — STOPPED BY OPERATOR\";\n    }\n\n    else {\n\n        haltReason = \"WAITING FOR GO\";\n        statusText = \"HALTED — WAITING FOR GO\";\n    }\n}\n\nelse if (state === \"RETURNING\") {\n\n    statusText = lowBatteryReturn\n        ? \"RETURNING — LOW BATTERY\"\n        : \"RETURNING — TO STATION A\";\n}\n\nelse if (state === \"CHARGING\") {\n\n    statusText = lowBatteryReturn\n        ? \"CHARGING — LOW BATTERY, GO allowed above 30%\"\n        : \"CHARGING\";\n}\n\n// Save robot context\ncontext.set(\"stationIndex\", index);\ncontext.set(\"atDock\", atDock);\ncontext.set(\"robotState\", state);\nglobal.set(\"robotState\", state);\n\ncontext.set(\"pausedState\", pausedState);\ncontext.set(\"critical\", critical);\ncontext.set(\"obstacle\", obstacle);\ncontext.set(\"battery\", battery);\ncontext.set(\"lowBatteryReturn\", lowBatteryReturn);\n\ncontext.set(\"emergencyReason\", emergencyReason);\ncontext.set(\"haltedBy\", haltedBy);\ncontext.set(\"lastCommand\", lastCommand);\ncontext.set(\"commandResult\", commandResult);\ncontext.set(\"commandTime\", commandTime);\ncontext.set(\"commandIdV5\", commandId);\ncontext.set(\"lastSafetyAt\", lastSafetyAt);\ncontext.set(\"readings\", readings);\n\n// Sensor readings for MQTT\nmsg.readings = readings;\n\n// Robot state for MQTT and Dashboard\nmsg.payload = {\n    location: stations[index],\n    state: state,\n    statusText: statusText,\n    haltReason: haltReason,\n    lastCommand: lastCommand,\n    commandResult: commandResult,\n    commandTime: commandTime,\n    commandId: commandId,\n    lowBatteryReturn: lowBatteryReturn,\n    sensorFresh: hasFreshSafetyData(),\n    lastSensorAt: lastSafetyAt > 0\n        ? new Date(lastSafetyAt).toISOString()\n        : null\n};\n\nreturn msg;\n",
     "outputs": 1,
     "timeout": 0,
     "noerr": 0,
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 1060,
-    "y": 280,
+    "x": 1180,
+    "y": 300,
     "wires": [
       [
         "1f012aad51c614b1",
@@ -1161,7 +1264,7 @@
     "z": "ea5ad681ee12c6a3",
     "g": "1c093ff3f7825b98",
     "name": "Robot Movement Result",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1169,8 +1272,8 @@
     "targetType": "jsonata",
     "statusVal": "",
     "statusType": "auto",
-    "x": 1410,
-    "y": 280,
+    "x": 1450,
+    "y": 300,
     "wires": []
   },
   {
@@ -1240,10 +1343,10 @@
     "g": "1c093ff3f7825b98",
     "name": "Robot Safety IN",
     "links": [
-      "57d81c79b50c9b18"
+      "e2ff10293922695d"
     ],
-    "x": 845,
-    "y": 140,
+    "x": 925,
+    "y": 220,
     "wires": [
       [
         "63860c8091e99ed1"
@@ -1286,7 +1389,7 @@
     "z": "ea5ad681ee12c6a3",
     "g": "d89bcc22643bee7a",
     "name": "Build MQTT Messages",
-    "func": "\nconst BASE = \"industrial/inspection_demo\";\n\nconst p = msg.payload;\nconst r = msg.readings;\n\n// Robot state MQTT message\nconst stateMsg = {\n    topic: BASE + \"/state\",\n    payload: {\n        state: p.state,\n        statusText: p.statusText,\n        haltReason: p.haltReason,\n        location: p.location,\n\n        lastCommand: p.lastCommand,\n        commandResult: p.commandResult,\n        commandTime: p.commandTime,\n\n        lowBatteryReturn: p.lowBatteryReturn,\n        sensorFresh: p.sensorFresh,\n        lastSensorAt: p.lastSensorAt\n    }\n};\n\n// Sensor telemetry MQTT message\nlet telemetryMsg = null;\n\nif (msg.safetyAction !== undefined && r) {\n\n    telemetryMsg = {\n        topic: BASE + \"/telemetry\",\n        payload: {\n            temperature: r.temperature,\n            gas: r.gas,\n            battery: r.battery,\n            obstacle: r.obstacle,\n            location: p.location\n        }\n    };\n}\n\nreturn [telemetryMsg, stateMsg];\n",
+    "func": "\nconst BASE = \"industrial/inspection_demo\";\n\nconst p = msg.payload;\nconst r = msg.readings;\nconst sentAt = Math.max(Date.now(), (context.get(\"lastSentAtV5\") || 0) + 1);\ncontext.set(\"lastSentAtV5\", sentAt);\n\n// Robot state MQTT message\nconst stateMsg = {\n    topic: BASE + \"/state\",\n    payload: {\n        state: p.state,\n        sentAt: sentAt,\n        commandId: p.commandId,\n        statusText: p.statusText,\n        haltReason: p.haltReason,\n        location: p.location,\n\n        lastCommand: p.lastCommand,\n        commandResult: p.commandResult,\n        commandTime: p.commandTime,\n\n        lowBatteryReturn: p.lowBatteryReturn,\n        sensorFresh: p.sensorFresh,\n        lastSensorAt: p.lastSensorAt\n    }\n};\n\n// Sensor telemetry MQTT message\nlet telemetryMsg = null;\n\nif (msg.safetyAction !== undefined && r) {\n\n    telemetryMsg = {\n        topic: BASE + \"/telemetry\",\n        payload: {\n            sentAt: sentAt,\n            temperature: r.temperature,\n            gas: r.gas,\n            battery: r.battery,\n            obstacle: r.obstacle,\n            location: p.location\n        }\n    };\n}\n\nreturn [telemetryMsg, stateMsg];\n",
     "outputs": 2,
     "timeout": 0,
     "noerr": 0,
@@ -1357,8 +1460,8 @@
     "rap": true,
     "rh": 0,
     "inputs": 0,
-    "x": 510,
-    "y": 600,
+    "x": 450,
+    "y": 660,
     "wires": [
       [
         "a5b0c1d2e3f40006"
@@ -1371,15 +1474,15 @@
     "z": "ea5ad681ee12c6a3",
     "g": "57bfba2857a74d66",
     "name": "Validate Command",
-    "func": "\n // Validate incoming MQTT commands\nif (msg.retain === true) {\n    node.warn(\"Ignored retained command\");\n\n    node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"retained ignored\"\n    });\n\n    return null;\n}\n\nlet p = msg.payload;\n\nif (Buffer.isBuffer(p)) {\n    p = p.toString();\n}\n\n// Accept plain text or command objects\nlet raw = (p !== null &&\n           typeof p === \"object\" &&\n           !Array.isArray(p))\n    ? p.command : p;\n\n// Normalize the command\nlet cmd = typeof raw === \"string\"\n    ? raw.trim().toUpperCase().replace(/[\\s_-]+/g, \" \")\n    : \"\";\n\nif (cmd === \"RETURN HOME\") {\n    cmd = \"HOME\";\n}\n\n// Reject invalid commands\nif (![\"GO\", \"STOP\", \"HOME\", \"RESET\"].includes(cmd)) {\n\n    node.warn(\"Rejected invalid command\");\n\n    node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"invalid command\"\n    });\n\n    msg.payload = \"INVALID\";\n    return msg;\n}\n\n// Forward valid commands\nnode.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: \"last: \" + cmd\n});\n\nmsg.payload = cmd;\n\nreturn msg;\n\n",
+    "func": "\n // Validate incoming MQTT commands\nif (msg.retain === true) {\n    node.warn(\"Ignored retained command\");\n\n    node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"retained ignored\"\n    });\n\n    return null;\n}\n\nlet p = msg.payload;\n\nif (Buffer.isBuffer(p)) {\n    p = p.toString();\n}\n\n// Accept JSON text as well as objects and legacy plain text.\nif (typeof p === \"string\" && p.trim().startsWith(\"{\")) {\n    try { p = JSON.parse(p); } catch (e) { p = null; }\n}\n// Accept plain text or command objects\nlet raw = (p !== null &&\n           typeof p === \"object\" &&\n           !Array.isArray(p))\n    ? p.command : p;\n\n// Normalize the command\nlet cmd = typeof raw === \"string\"\n    ? raw.trim().toUpperCase().replace(/[\\s_-]+/g, \" \")\n    : \"\";\n\nif (cmd === \"RETURN HOME\") {\n    cmd = \"HOME\";\n}\n\n// Reject invalid commands\nif (![\"GO\", \"STOP\", \"HOME\", \"RESET\"].includes(cmd)) {\n\n    node.warn(\"Rejected invalid command\");\n\n    node.status({\n        fill: \"red\",\n        shape: \"ring\",\n        text: \"invalid command\"\n    });\n\n    msg.payload = \"INVALID\";\n    return msg;\n}\n\n// Built-in operator commands carry a unique id and creation timestamp.\n// Legacy plain-text commands remain supported for the course MQTT interface.\nconst hasMetadata = p && typeof p === \"object\" &&\n    (\"commandId\" in p || \"issuedAt\" in p);\nif (hasMetadata) {\n    const now = Date.now();\n    const stamp = p.issuedAt;\n    const id = p.commandId;\n    const previous = context.get(\"lastIssuedAtV5\") || 0;\n    if (typeof id !== \"string\" || !id.length || id.length > 128 ||\n        !Number.isSafeInteger(stamp) || stamp <= 0 ||\n        stamp > now + 2000 || now - stamp > 15000 || stamp <= previous) {\n        node.warn(\"Ignored expired, duplicate, or out-of-order MQTT command\");\n        return null;\n    }\n    context.set(\"lastIssuedAtV5\", stamp);\n    msg.commandId = id;\n} else {\n    msg.commandId = null;\n}\n\n// Forward valid commands\nnode.status({\n    fill: \"green\",\n    shape: \"dot\",\n    text: \"last: \" + cmd\n});\n\nmsg.payload = cmd;\n\nreturn msg;\n\n",
     "outputs": 1,
     "timeout": 0,
     "noerr": 0,
     "initialize": "",
     "finalize": "",
     "libs": [],
-    "x": 810,
-    "y": 600,
+    "x": 750,
+    "y": 660,
     "wires": [
       [
         "63860c8091e99ed1"
@@ -1433,7 +1536,7 @@
     "z": "ea5ad681ee12c6a3",
     "g": "d89bcc22643bee7a",
     "name": "Alert Result",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1485,12 +1588,12 @@
     "tosidebar": true,
     "console": false,
     "tostatus": false,
-    "complete": "topic",
+    "complete": "payload",
     "targetType": "msg",
     "statusVal": "",
     "statusType": "auto",
-    "x": 2010,
-    "y": 560,
+    "x": 2030,
+    "y": 580,
     "wires": []
   },
   {
@@ -1508,8 +1611,8 @@
     "correl": "",
     "expiry": "",
     "broker": "e570f9d1ea95fb02",
-    "x": 1480,
-    "y": 320,
+    "x": 1580,
+    "y": 260,
     "wires": []
   },
   {
@@ -1534,11 +1637,11 @@
     "topic": "",
     "payload": "GO",
     "payloadType": "str",
-    "x": 1170,
-    "y": 240,
+    "x": 1070,
+    "y": 180,
     "wires": [
       [
-        "9a2e465cb47f8190"
+        "d500000000000001"
       ]
     ]
   },
@@ -1564,11 +1667,11 @@
     "topic": "",
     "payload": "RESET",
     "payloadType": "str",
-    "x": 1160,
-    "y": 300,
+    "x": 1060,
+    "y": 240,
     "wires": [
       [
-        "9a2e465cb47f8190"
+        "d500000000000001"
       ]
     ]
   },
@@ -1601,7 +1704,7 @@
     "z": "1954cb64d28e5371",
     "g": "0fbb16d083ae3386",
     "name": "Telemetry Received",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1642,7 +1745,7 @@
     "z": "1954cb64d28e5371",
     "g": "0fbb16d083ae3386",
     "name": "State Received",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1683,7 +1786,7 @@
     "z": "1954cb64d28e5371",
     "g": "0fbb16d083ae3386",
     "name": "Alert Received",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1701,7 +1804,7 @@
     "z": "1954cb64d28e5371",
     "g": "14bd800f992da4ff",
     "name": "Control Center Logic",
-    "func": "\nconst BASE = \"industrial/inspection_demo\";\n\nconst types = [\"TEMPERATURE\", \"GAS\", \"OBSTACLE\", \"BATTERY\"];\n\nconst stations = [\n    \"Station A\", \"Station B\", \"Station C\", \"Station D\"\n];\n\nconst rank = {\n    NORMAL: 0,\n    WARNING: 1,\n    CRITICAL: 2\n};\n\n// Alert messages\nconst alertMessages = {\n    TEMPERATURE: {\n        CRITICAL: \"Critical temperature detected\",\n        WARNING: \"High temperature detected\"\n    },\n    GAS: {\n        CRITICAL: \"Hazardous gas detected\",\n        WARNING: \"Elevated gas level detected\"\n    },\n    OBSTACLE: {\n        WARNING: \"Obstacle detected on route\"\n    },\n    BATTERY: {\n        CRITICAL: \"Low battery - return to base required\",\n        WARNING: \"Low battery warning\"\n    }\n};\n\nfunction readingLabel(type, v) {\n    if (type === \"TEMPERATURE\")\n        return \"Temperature: \" + v + \"°C\";\n\n    if (type === \"GAS\")\n        return \"Gas Level: \" + v;\n\n    if (type === \"OBSTACLE\")\n        return v ? \"Obstacle: detected\" : \"Obstacle: cleared\";\n\n    return \"Battery: \" + v + \"%\";\n}\n\n// The heartbeat updates the dashboard when MQTT is silent\nconst isHeartbeat = msg.topic === \"local/cc-heartbeat\";\n\nlet p = msg.payload;\n\n// Decode incoming MQTT messages\nif (!isHeartbeat) {\n\n    if (Buffer.isBuffer(p)) {\n        p = p.toString();\n    }\n\n    if (typeof p === \"string\") {\n        try {\n            p = JSON.parse(p);\n        }\n        catch (e) {\n            return null;\n        }\n    }\n\n    if (!p || typeof p !== \"object\" ||\n        Array.isArray(p)) {\n        return null;\n    }\n}\n\n// Retrieve saved data\nlet t = context.get(\"telemetry\") || null;\nlet s = context.get(\"robot\") || null;\nlet active = context.get(\"activeAlerts\") || {};\nlet lastAlert = context.get(\"lastAlert\") || null;\nlet lastEvent = context.get(\"lastAlertEvent\") || null;\n\nlet telemetryAt = context.get(\"telemetryAt\") || null;\nlet stateAt = context.get(\"stateAt\") || null;\n\n// Process telemetry\nif (msg.topic === BASE + \"/telemetry\") {\n\n    if (!Number.isFinite(p.temperature) ||\n        !Number.isFinite(p.gas) ||\n        !Number.isFinite(p.battery) ||\n        typeof p.obstacle !== \"boolean\" ||\n        p.temperature < 20 || p.temperature > 80 ||\n        p.gas < 0 || p.gas > 100 ||\n        p.battery < 0 || p.battery > 100 ||\n        !stations.includes(p.location)) {\n\n        return null;\n    }\n\n    t = p;\n    telemetryAt = new Date().toISOString();\n\n    // Determine sensor severity\n    const levels = {\n        TEMPERATURE: t.temperature > 65\n            ? \"CRITICAL\"\n            : t.temperature > 50\n                ? \"WARNING\" : \"NORMAL\",\n\n        GAS: t.gas >= 70\n            ? \"CRITICAL\"\n            : t.gas >= 50\n                ? \"WARNING\" : \"NORMAL\",\n\n        OBSTACLE: t.obstacle\n            ? \"WARNING\" : \"NORMAL\",\n\n        BATTERY: t.battery <= 20\n            ? \"CRITICAL\"\n            : t.battery <= 30\n                ? \"WARNING\" : \"NORMAL\"\n    };\n\n    // Manage active alerts\n    for (const type of types) {\n\n        const severity = levels[type];\n        const sensor = type.toLowerCase();\n\n        if (severity === \"NORMAL\") {\n            delete active[type];\n        }\n\n        else if (!active[type] ||\n            active[type].severity !== severity) {\n\n            active[type] = {\n                type: type,\n                severity: severity,\n                active: true,\n                station: t.location,\n                sensor: sensor,\n                value: t[sensor],\n                currentValue: t[sensor],\n                time: new Date().toISOString()\n            };\n        }\n\n        else {\n            active[type].currentValue = t[sensor];\n        }\n    }\n}\n\n// Process robot state\nelse if (msg.topic === BASE + \"/state\") {\n\n    const validStates = [\n        \"MOVING\",\n        \"INSPECTING\",\n        \"HALTED\",\n        \"EMERGENCY HALT\",\n        \"RETURNING\",\n        \"CHARGING\"\n    ];\n\n    if (!validStates.includes(p.state) ||\n        !stations.includes(p.location)) {\n        return null;\n    }\n\n    s = p;\n    stateAt = new Date().toISOString();\n}\n\n// Process alert messages\nelse if (msg.topic === BASE + \"/alerts\") {\n\n    if (!types.includes(p.type) ||\n        ![\"NORMAL\", \"WARNING\", \"CRITICAL\"]\n            .includes(p.severity) ||\n        p.active !== (p.severity !== \"NORMAL\") ||\n        !Number.isFinite(Date.parse(p.time))) {\n\n        return null;\n    }\n\n    // Active alerts are controlled by telemetry\n    // A delayed NORMAL event must not remove a newer critical alert\n\n    if (!lastEvent ||\n        Date.parse(p.time) >= Date.parse(lastEvent.time)) {\n\n        lastEvent = p;\n    }\n\n    if (p.active &&\n        (!lastAlert ||\n            Date.parse(p.time) >= Date.parse(lastAlert.time))) {\n\n        lastAlert = p;\n    }\n}\n\n// Heartbeat: no new robot data, only update data age\nelse if (!isHeartbeat) {\n    return null;\n}\n\n// Sort active alerts\nconst robotNow = s ? s.state : \"UNKNOWN\";\n\nconst activeAlerts = Object.values(active).sort((a, b) =>\n    Date.parse(b.time) - Date.parse(a.time) ||\n    rank[b.severity] - rank[a.severity]\n).map(a => {\n\n    const message =\n        (alertMessages[a.type] || {})[a.severity] || \"\";\n\n    return Object.assign({}, a, {\n        message: message,\n        text: a.severity + \" — \" + message +\n            \" — \" + a.station +\n            \" — \" + readingLabel(a.type, a.currentValue) +\n            \" — Robot: \" + robotNow\n    });\n});\n\n// Determine sensor safety\nlet sensorSafety = t ? \"NORMAL\" : \"UNKNOWN\";\n\nif (activeAlerts.some(a => a.severity === \"CRITICAL\")) {\n    sensorSafety = \"CRITICAL\";\n}\n\nelse if (activeAlerts.length) {\n    sensorSafety = \"WARNING\";\n}\n\n// Determine overall robot safety\nlet overallSafety = t && s ? sensorSafety : \"UNKNOWN\";\n\n// Use the explicit low battery return field\n// Fall back to old status text if the field is missing\nconst forcedReturn = !!s && (\n    typeof s.lowBatteryReturn === \"boolean\"\n        ? s.lowBatteryReturn\n        : (\n            [\"RETURNING\", \"CHARGING\"].includes(s.state) &&\n            String(s.statusText || \"\")\n                .includes(\"LOW BATTERY\")\n        )\n);\n\nif (sensorSafety === \"CRITICAL\" ||\n    (s && s.state === \"EMERGENCY HALT\") ||\n    forcedReturn) {\n\n    overallSafety = \"CRITICAL\";\n}\n\n// Check data freshness\nconst WATCHDOG_MS = 15000;\nconst nowMs = Date.now();\n\nconst telemetryStale =\n    !telemetryAt ||\n    !Number.isFinite(Date.parse(telemetryAt)) ||\n    nowMs - Date.parse(telemetryAt) > WATCHDOG_MS;\n\nconst stateStale =\n    !stateAt ||\n    !Number.isFinite(Date.parse(stateAt)) ||\n    nowMs - Date.parse(stateAt) > WATCHDOG_MS;\n\nconst dataStale = telemetryStale || stateStale;\n\n// Do not show stale safe data as a confirmed safe state\n// Preserve known critical conditions until fresh data clears them\nif (dataStale && overallSafety !== \"CRITICAL\") {\n    overallSafety = \"UNKNOWN\";\n}\n\n// Prepare alert panel\nlet alertPanel = null;\n\nif (activeAlerts.length) {\n\n    const a = activeAlerts[0];\n\n    alertPanel = {\n        source: \"ACTIVE\",\n        type: a.type,\n        severity: a.severity,\n        active: true,\n        station: a.station,\n        sensor: a.sensor,\n        value: a.currentValue,\n        message: a.message,\n        text: a.text,\n        time: a.time\n    };\n}\n\nelse if (lastEvent) {\n\n    alertPanel = {\n        source: \"LAST EVENT\",\n        type: lastEvent.type,\n        severity: lastEvent.severity,\n        active: false,\n        station: lastEvent.station,\n        sensor: lastEvent.sensor,\n        value: lastEvent.value,\n        message: lastEvent.message,\n        text: lastEvent.text || \"\",\n        time: lastEvent.time\n    };\n}\n\n// Save Control Center context\ncontext.set(\"telemetryAt\", telemetryAt);\ncontext.set(\"stateAt\", stateAt);\ncontext.set(\"telemetry\", t);\ncontext.set(\"robot\", s);\ncontext.set(\"activeAlerts\", active);\ncontext.set(\"lastAlert\", lastAlert);\ncontext.set(\"lastAlertEvent\", lastEvent);\n\n// Prepare dashboard data\nmsg.payload = {\n\n    // Connection and freshness\n    ready: !!(t && s && !dataStale),\n    hasData: !!(t && s),\n\n    dataStale: dataStale,\n    telemetryStale: telemetryStale,\n    stateStale: stateStale,\n\n    sensorDataAgeSeconds: telemetryAt\n        ? Math.max(\n            0,\n            Math.round(\n                (nowMs - Date.parse(telemetryAt)) / 1000\n            )\n        )\n        : null,\n\n    // Sensor readings\n    temperature: t ? t.temperature : null,\n    gas: t ? t.gas : null,\n    battery: t ? t.battery : null,\n    obstacle: t ? t.obstacle : null,\n\n    // Robot location and state\n    location: s\n        ? s.location\n        : t ? t.location : \"UNKNOWN\",\n\n    robotState: s ? s.state : \"UNKNOWN\",\n\n    statusText: s\n        ? s.statusText\n        : \"Waiting for robot data\",\n\n    haltReason: s ? s.haltReason : \"\",\n\n    // Safety\n    sensorSafety: sensorSafety,\n    overallSafety: overallSafety,\n    forcedReturn: forcedReturn,\n\n    lowBatteryReturn: !!(s && s.lowBatteryReturn),\n\n    robotSensorFresh:\n        s && typeof s.sensorFresh === \"boolean\"\n            ? s.sensorFresh\n            : null,\n\n    // Alerts\n    activeAlerts: activeAlerts,\n    latestActiveAlert: activeAlerts[0] || null,\n\n    lastAlert: lastAlert,\n    lastAlertEvent: lastEvent,\n\n    // Operator commands\n    lastCommand: s ? s.lastCommand : \"NONE\",\n    commandResult: s ? s.commandResult : \"\",\n    commandTime: s\n        ? (s.commandTime || null)\n        : null,\n\n    // Message receipt times\n    stateUpdatedAt: stateAt,\n    telemetryUpdatedAt: telemetryAt,\n\n    // Dashboard alert panel\n    alertPanel: alertPanel,\n\n    alertPanelText: alertPanel\n        ? alertPanel.text\n        : \"No alerts yet\"\n};\n\ncontext.set(\n    \"lastOutput\",\n    JSON.parse(JSON.stringify(msg.payload))\n);\n\nreturn msg;\n",
+    "func": "\nconst BASE = \"industrial/inspection_demo\";\n\nconst types = [\"TEMPERATURE\", \"GAS\", \"OBSTACLE\", \"BATTERY\"];\n\nconst stations = [\n    \"Station A\", \"Station B\", \"Station C\", \"Station D\"\n];\n\nconst rank = {\n    NORMAL: 0,\n    WARNING: 1,\n    CRITICAL: 2\n};\n\n// Alert messages\nconst alertMessages = {\n    TEMPERATURE: {\n        CRITICAL: \"Critical temperature detected\",\n        WARNING: \"High temperature detected\"\n    },\n    GAS: {\n        CRITICAL: \"Hazardous gas detected\",\n        WARNING: \"Elevated gas level detected\"\n    },\n    OBSTACLE: {\n        WARNING: \"Obstacle detected on route\"\n    },\n    BATTERY: {\n        CRITICAL: \"Low battery - return to base required\",\n        WARNING: \"Low battery warning\"\n    }\n};\n\nfunction readingLabel(type, v) {\n    if (type === \"TEMPERATURE\")\n        return \"Temperature: \" + v + \"°C\";\n\n    if (type === \"GAS\")\n        return \"Gas Level: \" + v;\n\n    if (type === \"OBSTACLE\")\n        return v ? \"Obstacle: detected\" : \"Obstacle: cleared\";\n\n    return \"Battery: \" + v + \"%\";\n}\n\n// The heartbeat updates the dashboard when MQTT is silent\nconst isHeartbeat = msg.topic === \"local/cc-heartbeat\";\n\nlet p = msg.payload;\n\n// Decode incoming MQTT messages\nif (!isHeartbeat) {\n\n    if (Buffer.isBuffer(p)) {\n        p = p.toString();\n    }\n\n    if (typeof p === \"string\") {\n        try {\n            p = JSON.parse(p);\n        }\n        catch (e) {\n            return null;\n        }\n    }\n\n    if (!p || typeof p !== \"object\" ||\n        Array.isArray(p)) {\n        return null;\n    }\n}\n\n// Retrieve saved data\nlet t = context.get(\"telemetry\") || null;\nlet s = context.get(\"robot\") || null;\nlet active = context.get(\"activeAlerts\") || {};\nlet lastAlert = context.get(\"lastAlert\") || null;\nlet lastEvent = context.get(\"lastAlertEvent\") || null;\n\nlet telemetryAt = context.get(\"telemetryAt\") || null;\nlet stateAt = context.get(\"stateAt\") || null;\n\n// Message age is measured at the robot, not at the MQTT receiver.\nconst sourceMaxAge = 15000;\nfunction validSourceStamp(stamp, previous) {\n    const now = Date.now();\n    return Number.isSafeInteger(stamp) && stamp > 0 &&\n        stamp <= now + 2000 && now - stamp <= sourceMaxAge &&\n        (!previous || stamp > Date.parse(previous));\n}\nif (!isHeartbeat && msg.retain === true) return null;\n\n// Process telemetry\nif (msg.topic === BASE + \"/telemetry\") {\n\n    if (!Number.isFinite(p.temperature) ||\n        !Number.isFinite(p.gas) ||\n        !Number.isFinite(p.battery) ||\n        typeof p.obstacle !== \"boolean\" ||\n        p.temperature < 20 || p.temperature > 80 ||\n        p.gas < 0 || p.gas > 100 ||\n        p.battery < 0 || p.battery > 100 ||\n        !stations.includes(p.location)) {\n\n        return null;\n    }\n\n    if (!validSourceStamp(p.sentAt, telemetryAt)) return null;\n    t = p;\n    telemetryAt = new Date(p.sentAt).toISOString();\n\n    // Determine sensor severity\n    const levels = {\n        TEMPERATURE: t.temperature > 65\n            ? \"CRITICAL\"\n            : t.temperature > 50\n                ? \"WARNING\" : \"NORMAL\",\n\n        GAS: t.gas >= 70\n            ? \"CRITICAL\"\n            : t.gas >= 50\n                ? \"WARNING\" : \"NORMAL\",\n\n        OBSTACLE: t.obstacle\n            ? \"WARNING\" : \"NORMAL\",\n\n        BATTERY: t.battery <= 20\n            ? \"CRITICAL\"\n            : t.battery <= 30\n                ? \"WARNING\" : \"NORMAL\"\n    };\n\n    // Manage active alerts\n    for (const type of types) {\n\n        const severity = levels[type];\n        const sensor = type.toLowerCase();\n\n        if (severity === \"NORMAL\") {\n            delete active[type];\n        }\n\n        else if (!active[type] ||\n            active[type].severity !== severity) {\n\n            active[type] = {\n                type: type,\n                severity: severity,\n                active: true,\n                station: t.location,\n                sensor: sensor,\n                value: t[sensor],\n                currentValue: t[sensor],\n                time: new Date().toISOString()\n            };\n        }\n\n        else {\n            active[type].currentValue = t[sensor];\n        }\n    }\n}\n\n// Process robot state\nelse if (msg.topic === BASE + \"/state\") {\n\n    const validStates = [\n        \"MOVING\",\n        \"INSPECTING\",\n        \"HALTED\",\n        \"EMERGENCY HALT\",\n        \"RETURNING\",\n        \"CHARGING\"\n    ];\n\n    if (!validStates.includes(p.state) ||\n        !stations.includes(p.location)) {\n        return null;\n    }\n\n    if (!validSourceStamp(p.sentAt, stateAt)) return null;\n    s = p;\n    stateAt = new Date(p.sentAt).toISOString();\n}\n\n// Process alert messages\nelse if (msg.topic === BASE + \"/alerts\") {\n\n    if (!types.includes(p.type) ||\n        ![\"NORMAL\", \"WARNING\", \"CRITICAL\"]\n            .includes(p.severity) ||\n        p.active !== (p.severity !== \"NORMAL\") ||\n        !Number.isFinite(Date.parse(p.time))) {\n\n        return null;\n    }\n\n    // Active alerts are controlled by telemetry\n    // A delayed NORMAL event must not remove a newer critical alert\n\n    if (!lastEvent ||\n        Date.parse(p.time) >= Date.parse(lastEvent.time)) {\n\n        lastEvent = p;\n    }\n\n    if (p.active &&\n        (!lastAlert ||\n            Date.parse(p.time) >= Date.parse(lastAlert.time))) {\n\n        lastAlert = p;\n    }\n}\n\n// Heartbeat: no new robot data, only update data age\nelse if (!isHeartbeat) {\n    return null;\n}\n\n// Sort active alerts\nconst robotNow = s ? s.state : \"UNKNOWN\";\n\nconst activeAlerts = Object.values(active).sort((a, b) =>\n    rank[b.severity] - rank[a.severity] ||\n    Date.parse(b.time) - Date.parse(a.time)\n).map(a => {\n\n    const message =\n        (alertMessages[a.type] || {})[a.severity] || \"\";\n\n    return Object.assign({}, a, {\n        message: message,\n        text: a.severity + \" — \" + message +\n            \" — \" + a.station +\n            \" — \" + readingLabel(a.type, a.currentValue) +\n            \" — Robot: \" + robotNow\n    });\n});\n\n// Determine sensor safety\nlet sensorSafety = t ? \"NORMAL\" : \"UNKNOWN\";\n\nif (activeAlerts.some(a => a.severity === \"CRITICAL\")) {\n    sensorSafety = \"CRITICAL\";\n}\n\nelse if (activeAlerts.length) {\n    sensorSafety = \"WARNING\";\n}\n\n// Determine overall robot safety\nlet overallSafety = t && s ? sensorSafety : \"UNKNOWN\";\n\n// Use the explicit low battery return field\n// Fall back to old status text if the field is missing\nconst forcedReturn = !!s && (\n    typeof s.lowBatteryReturn === \"boolean\"\n        ? s.lowBatteryReturn\n        : (\n            [\"RETURNING\", \"CHARGING\"].includes(s.state) &&\n            String(s.statusText || \"\")\n                .includes(\"LOW BATTERY\")\n        )\n);\n\nif (sensorSafety === \"CRITICAL\" ||\n    (s && s.state === \"EMERGENCY HALT\") ||\n    forcedReturn) {\n\n    overallSafety = \"CRITICAL\";\n}\n\n// Check data freshness\nconst WATCHDOG_MS = 15000;\nconst nowMs = Date.now();\n\nconst telemetryStale =\n    !telemetryAt ||\n    !Number.isFinite(Date.parse(telemetryAt)) ||\n    nowMs - Date.parse(telemetryAt) > WATCHDOG_MS;\n\nconst stateStale =\n    !stateAt ||\n    !Number.isFinite(Date.parse(stateAt)) ||\n    nowMs - Date.parse(stateAt) > WATCHDOG_MS;\n\nconst dataStale = telemetryStale || stateStale;\n\n// Do not show stale safe data as a confirmed safe state\n// Preserve known critical conditions until fresh data clears them\nif (dataStale && overallSafety !== \"CRITICAL\") {\n    overallSafety = \"UNKNOWN\";\n}\n\n// Prepare alert panel\nlet alertPanel = null;\n\nif (activeAlerts.length) {\n\n    const a = activeAlerts[0];\n\n    alertPanel = {\n        source: \"ACTIVE\",\n        type: a.type,\n        severity: a.severity,\n        active: true,\n        station: a.station,\n        sensor: a.sensor,\n        value: a.currentValue,\n        message: a.message,\n        text: a.text,\n        time: a.time\n    };\n}\n\nelse if (lastEvent) {\n\n    alertPanel = {\n        source: \"LAST EVENT\",\n        type: lastEvent.type,\n        severity: lastEvent.severity,\n        active: false,\n        station: lastEvent.station,\n        sensor: lastEvent.sensor,\n        value: lastEvent.value,\n        message: lastEvent.message,\n        text: lastEvent.text || \"\",\n        time: lastEvent.time\n    };\n}\n\n// Save Control Center context\ncontext.set(\"telemetryAt\", telemetryAt);\ncontext.set(\"stateAt\", stateAt);\ncontext.set(\"telemetry\", t);\ncontext.set(\"robot\", s);\ncontext.set(\"activeAlerts\", active);\ncontext.set(\"lastAlert\", lastAlert);\ncontext.set(\"lastAlertEvent\", lastEvent);\n\n// Prepare dashboard data\nmsg.payload = {\n\n    // Connection and freshness\n    ready: !!(t && s && !dataStale),\n    hasData: !!(t && s),\n\n    dataStale: dataStale,\n    telemetryStale: telemetryStale,\n    stateStale: stateStale,\n\n    sensorDataAgeSeconds: telemetryAt\n        ? Math.max(\n            0,\n            Math.round(\n                (nowMs - Date.parse(telemetryAt)) / 1000\n            )\n        )\n        : null,\n\n    // Sensor readings\n    temperature: t ? t.temperature : null,\n    gas: t ? t.gas : null,\n    battery: t ? t.battery : null,\n    obstacle: t ? t.obstacle : null,\n\n    // Robot location and state\n    location: s\n        ? s.location\n        : t ? t.location : \"UNKNOWN\",\n\n    robotState: s ? s.state : \"UNKNOWN\",\n\n    statusText: s\n        ? s.statusText\n        : \"Waiting for robot data\",\n\n    haltReason: s ? s.haltReason : \"\",\n\n    // Safety\n    sensorSafety: sensorSafety,\n    overallSafety: overallSafety,\n    forcedReturn: forcedReturn,\n\n    lowBatteryReturn: !!(s && s.lowBatteryReturn),\n\n    robotSensorFresh:\n        s && typeof s.sensorFresh === \"boolean\"\n            ? s.sensorFresh\n            : null,\n\n    // Alerts\n    activeAlerts: activeAlerts,\n    latestActiveAlert: activeAlerts[0] || null,\n\n    lastAlert: lastAlert,\n    lastAlertEvent: lastEvent,\n\n    // Operator commands\n    lastCommand: s ? s.lastCommand : \"NONE\",\n    commandResult: s ? s.commandResult : \"\",\n    commandId: s ? (s.commandId || null) : null,\n    commandTime: s\n        ? (s.commandTime || null)\n        : null,\n\n    // Message receipt times\n    stateUpdatedAt: stateAt,\n    telemetryUpdatedAt: telemetryAt,\n\n    // Dashboard alert panel\n    alertPanel: alertPanel,\n\n    alertPanelText: alertPanel\n        ? alertPanel.text\n        : \"No alerts yet\"\n};\n\ncontext.set(\n    \"lastOutput\",\n    JSON.parse(JSON.stringify(msg.payload))\n);\n\nreturn msg;\n",
     "outputs": 1,
     "timeout": 0,
     "noerr": 0,
@@ -1713,7 +1816,7 @@
     "wires": [
       [
         "ce5dc3c415e0731f",
-        "d400000000000002"
+        "357f6f7e970235b0"
       ]
     ]
   },
@@ -1723,7 +1826,7 @@
     "z": "1954cb64d28e5371",
     "g": "14bd800f992da4ff",
     "name": "Control Center Result",
-    "active": true,
+    "active": false,
     "tosidebar": true,
     "console": false,
     "tostatus": false,
@@ -1754,7 +1857,7 @@
     "crontab": "",
     "once": true,
     "onceDelay": 0.1,
-    "topic": "\tlocal/cc-heartbeat",
+    "topic": "local/cc-heartbeat",
     "payload": "",
     "payloadType": "date",
     "x": 260,
@@ -1787,11 +1890,11 @@
     "topic": "",
     "payload": "STOP",
     "payloadType": "str",
-    "x": 1160,
-    "y": 360,
+    "x": 1060,
+    "y": 300,
     "wires": [
       [
-        "9a2e465cb47f8190"
+        "d500000000000001"
       ]
     ]
   },
@@ -1817,31 +1920,25 @@
     "topic": "",
     "payload": "HOME",
     "payloadType": "str",
-    "x": 1160,
-    "y": 420,
+    "x": 1060,
+    "y": 360,
     "wires": [
       [
-        "9a2e465cb47f8190"
+        "d500000000000001"
       ]
     ]
   },
   {
-    "id": "d400000000000001",
-    "type": "tab",
-    "label": "Flow 4 — Operator Dashboard",
-    "disabled": false,
-    "info": "Native HTTP dashboard; no additional palette packages."
-  },
-  {
-    "id": "d400000000000002",
+    "id": "357f6f7e970235b0",
     "type": "link out",
     "z": "1954cb64d28e5371",
+    "g": "14bd800f992da4ff",
     "name": "Dashboard data OUT",
     "mode": "link",
     "links": [
       "d400000000000003"
     ],
-    "x": 980,
+    "x": 725,
     "y": 560,
     "wires": []
   },
@@ -1849,155 +1946,173 @@
     "id": "d400000000000003",
     "type": "link in",
     "z": "d400000000000001",
+    "g": "11d9db701b31277b",
     "name": "Control Center data IN",
-    "x": 160,
-    "y": 100,
+    "links": [
+      "357f6f7e970235b0"
+    ],
+    "x": 85,
+    "y": 120,
     "wires": [
       [
         "d400000000000004"
       ]
-    ],
-    "links": [
-      "d400000000000002"
     ]
   },
   {
     "id": "d400000000000004",
     "type": "function",
     "z": "d400000000000001",
+    "g": "11d9db701b31277b",
     "name": "Store dashboard snapshot",
-    "x": 390,
-    "y": 100,
-    "wires": [],
     "func": "flow.set(\"dashboardSnapshot\", msg.payload); return null;",
     "outputs": 1,
     "noerr": 0,
     "initialize": "",
     "finalize": "",
-    "libs": []
+    "libs": [],
+    "x": 315,
+    "y": 120,
+    "wires": [
+      []
+    ]
   },
   {
     "id": "d400000000000005",
     "type": "http in",
     "z": "d400000000000001",
+    "g": "a29b7bfd9f8f0c6e",
     "name": "Dashboard page",
-    "x": 160,
-    "y": 200,
+    "url": "/robot-dashboard",
+    "method": "get",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 140,
+    "y": 240,
     "wires": [
       [
         "d400000000000006"
       ]
-    ],
-    "url": "/robot-dashboard",
-    "method": "get",
-    "upload": false,
-    "swaggerDoc": ""
+    ]
   },
   {
     "id": "d400000000000006",
     "type": "template",
     "z": "d400000000000001",
+    "g": "a29b7bfd9f8f0c6e",
     "name": "Dashboard HTML",
-    "x": 390,
-    "y": 200,
-    "wires": [
-      [
-        "d400000000000007"
-      ]
-    ],
     "field": "payload",
     "fieldType": "msg",
     "format": "html",
     "syntax": "plain",
-    "template": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><title>Industrial Robot | Control Center</title><style>\n*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e7edf7;font:15px system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:30px 22px}header{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}h1{font-size:28px;margin:5px 0}h2{font-size:17px;margin:0 0 16px}small,.muted{color:#9baec5}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:20px 0}.panel{background:#142034;border:1px solid #293b55;border-radius:14px;padding:20px}.value{font-size:30px;font-weight:700;margin:10px 0}.badge{padding:8px 12px;border-radius:20px;background:#334155}.NORMAL,.ready{color:#76e5b1}.WARNING{color:#f9ce71}.CRITICAL{color:#ff8585}.route{display:flex;justify-content:space-between;gap:8px;margin:20px 0;flex-wrap:wrap}.station{flex:1;text-align:center;padding:15px 8px;border:1px solid #3b506d;border-radius:10px;color:#aebed1}.station.active{background:#164e63;border-color:#67e8f9;color:white}.buttons{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}button{font:inherit;font-weight:bold;color:white;border:0;border-radius:9px;padding:14px 6px;background:#315b86;cursor:pointer}button[data-c=GO]{background:#16734c}button[data-c=STOP]{background:#a52d40}button:disabled{opacity:.4;cursor:not-allowed}.alert{border-bottom:1px solid #304057;padding:12px 0;overflow-wrap:anywhere}.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}@media(max-width:650px){.pair{grid-template-columns:1fr}.buttons{grid-template-columns:1fr 1fr}}footer{margin-top:20px;color:#9baec5;font-size:12px}</style></head><body><main><header><div><small>INDUSTRIAL INSPECTION ROBOT / Nuha · Joud · Dan · Latifah · Ashwaq</small><h1>Robot Control Center</h1><div class=\"muted\">Live monitoring &amp; operator commands</div></div><div id=\"connection\" class=\"badge\">Waiting for data</div></header><div class=\"grid\"><div class=\"panel\"><small>Temperature</small><div class=\"value\" id=\"temp\">—</div><small id=\"tempLevel\"></small></div><div class=\"panel\"><small>Gas level</small><div class=\"value\" id=\"gas\">—</div><small id=\"gasLevel\"></small></div><div class=\"panel\"><small>Battery</small><div class=\"value\" id=\"battery\">—</div><small id=\"batteryLevel\"></small></div><div class=\"panel\"><small>Obstacle</small><div class=\"value\" id=\"obstacle\">—</div></div></div><section class=\"panel\"><h2>Robot location &amp; state</h2><div class=\"route\" id=\"route\"><div class=\"station\">Station A</div><div class=\"station\">Station B</div><div class=\"station\">Station C</div><div class=\"station\">Station D</div></div><div class=\"value\" id=\"state\">UNKNOWN</div><div id=\"status\" class=\"muted\">Waiting for robot data</div><p>Overall safety: <b id=\"safety\">UNKNOWN</b></p><small id=\"freshness\">No readings yet</small></section><div class=\"pair\"><section class=\"panel\"><h2>Operator commands</h2><div class=\"buttons\"><button data-c=\"GO\" disabled>GO</button><button data-c=\"STOP\" disabled>STOP</button><button data-c=\"HOME\" disabled>HOME</button><button data-c=\"RESET\" disabled>RESET</button></div><p id=\"send\" aria-live=\"polite\" class=\"muted\">Waiting for live data</p><p>Last command: <b id=\"last\">—</b></p><p id=\"result\" class=\"muted\">No command feedback</p><small id=\"commandTime\"></small></section><section class=\"panel\"><h2>Active safety alerts</h2><div id=\"alerts\">Waiting for data</div><p class=\"muted\" id=\"event\"></p></section></div><footer>Simulation dashboard · Node-RED / MQTT · Readings refresh every second · Stale after 15 seconds</footer></main><script>\nconst $=id=>document.getElementById(id); const put=(id,v)=>$(id).textContent=v??'—';const level=(id,v)=>{$(id).textContent=v;$(id).className=v};let ready=false,busy=false;const buttons=[...document.querySelectorAll('button[data-c]')];function controls(){buttons.forEach(b=>b.disabled=busy||(!ready&&b.dataset.c!=='STOP'));}function fmt(v,s=''){return v==null?'—':v+s}function paint(d){ready=d.ready===true;controls();put('connection',ready?'LIVE DATA':d.hasData?'STALE DATA — check MQTT':'WAITING FOR MQTT');$('connection').className='badge '+(ready?'ready':'WARNING');put('temp',fmt(d.temperature,' °C'));put('gas',fmt(d.gas));put('battery',fmt(d.battery,'%'));put('obstacle',d.obstacle==null?'—':d.obstacle?'Detected':'Clear');level('tempLevel',d.temperature==null?'UNKNOWN':d.temperature>65?'CRITICAL':d.temperature>50?'WARNING':'NORMAL');level('gasLevel',d.gas==null?'UNKNOWN':d.gas>=70?'CRITICAL':d.gas>=50?'WARNING':'NORMAL');level('batteryLevel',d.battery==null?'UNKNOWN':d.battery<=20?'CRITICAL':d.battery<=30?'WARNING':'NORMAL');put('state',d.robotState);put('status',d.statusText);level('safety',d.overallSafety||'UNKNOWN');put('freshness','Sensor data age: '+fmt(d.sensorDataAgeSeconds,' s')+(d.robotSensorFresh===false?' · Robot sensor data stale':''));document.querySelectorAll('.station').forEach(e=>e.classList.toggle('active',e.textContent===d.location));put('last',d.lastCommand);put('result',d.commandResult||'No command feedback');put('commandTime',d.commandTime?new Date(d.commandTime).toLocaleString():'');$('alerts').replaceChildren();const alerts=d.activeAlerts||[];if(!alerts.length)put('alerts',ready?'No active alerts':'Waiting for fresh data');for(const a of alerts){const el=document.createElement('div');el.className='alert '+a.severity;el.textContent=a.text||a.message;$('alerts').append(el)}put('event',d.lastAlertEvent?'Last event: '+(d.lastAlertEvent.text||d.lastAlertEvent.message||d.lastAlertEvent.type):'');}async function refresh(){try{const r=await fetch('robot-dashboard/data',{cache:'no-store'});if(!r.ok)throw Error();paint(await r.json())}catch(e){ready=false;controls();put('connection','DASHBOARD OFFLINE');$('connection').className='badge CRITICAL';}finally{setTimeout(refresh,1000)}}buttons.forEach(b=>b.addEventListener('click',async()=>{busy=true;controls();put('send','Sending '+b.dataset.c+'…');try{const r=await fetch('robot-dashboard/command',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({command:b.dataset.c})});const d=await r.json();put('send',d.message||'Command request sent');}catch(e){put('send','Request failed — check Node-RED');}finally{busy=false;controls()}}));refresh();</script></body></html>",
-    "output": "str"
+    "template": "<!doctype html>\n<html lang=\"en\">\n\n<head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n    <title>Smart Industrial Robot | Control Center</title>\n    <style>\n        * {\n            box-sizing: border-box;\n        }\n\n        body {\n            margin: 0;\n            background: #0b1220;\n            color: #e7edf7;\n            font: 15px system-ui, sans-serif;\n        }\n\n        main {\n            max-width: 1150px;\n            margin: auto;\n            padding: 30px 22px;\n        }\n\n        header {\n            display: flex;\n            justify-content: space-between;\n            align-items: center;\n            gap: 15px;\n            flex-wrap: wrap;\n        }\n\n        h1 {\n            font-size: 28px;\n            margin: 5px 0;\n        }\n\n        h2 {\n            font-size: 17px;\n            margin: 0 0 16px;\n        }\n\n        small,\n        .muted {\n            color: #9baec5;\n        }\n\n        .grid {\n            display: grid;\n            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));\n            gap: 14px;\n            margin: 20px 0;\n        }\n\n        .panel {\n            background: #142034;\n            border: 1px solid #293b55;\n            border-radius: 14px;\n            padding: 20px;\n        }\n\n        .value {\n            font-size: 30px;\n            font-weight: 700;\n            margin: 10px 0;\n        }\n\n        .badge {\n            padding: 8px 12px;\n            border-radius: 20px;\n            background: #334155;\n            font-size: 13px;\n        }\n\n        .NORMAL,\n        .ready {\n            color: #76e5b1;\n        }\n\n        .WARNING {\n            color: #f9ce71;\n        }\n\n        .CRITICAL {\n            color: #ff8585;\n        }\n\n        .track-wrap {\n            background: #0d1729;\n            border: 1px solid #253854;\n            border-radius: 12px;\n            padding: 12px;\n            margin: 16px 0;\n        }\n\n        .track-svg {\n            width: 100%;\n            height: auto;\n            display: block;\n        }\n\n        #botMarker {\n            transition: transform 0.5s ease;\n        }\n\n        .route {\n            display: flex;\n            justify-content: space-between;\n            gap: 8px;\n            margin: 16px 0;\n            flex-wrap: wrap;\n        }\n\n        .station {\n            flex: 1;\n            text-align: center;\n            padding: 14px 8px;\n            border: 1px solid #3b506d;\n            border-radius: 10px;\n            color: #aebed1;\n        }\n\n        .station.active {\n            background: #164e63;\n            border-color: #67e8f9;\n            color: white;\n        }\n\n        .buttons {\n            display: grid;\n            grid-template-columns: repeat(4, 1fr);\n            gap: 10px;\n        }\n\n        button {\n            font: inherit;\n            font-weight: bold;\n            color: white;\n            border: 0;\n            border-radius: 9px;\n            padding: 14px 6px;\n            background: #315b86;\n            cursor: pointer;\n        }\n\n        button[data-c=GO] {\n            background: #16734c;\n        }\n\n        button[data-c=STOP] {\n            background: #a52d40;\n        }\n\n        button:disabled {\n            opacity: 0.4;\n            cursor: not-allowed;\n        }\n\n        .alert {\n            border-bottom: 1px solid #304057;\n            padding: 12px 0;\n            overflow-wrap: anywhere;\n        }\n\n        .pair {\n            display: grid;\n            grid-template-columns: 1fr 1fr;\n            gap: 14px;\n            margin: 14px 0;\n        }\n\n        @media (max-width: 650px) {\n            .pair {\n                grid-template-columns: 1fr;\n            }\n\n            .buttons {\n                grid-template-columns: 1fr 1fr;\n            }\n        }\n\n        /* --- Subtle visual enhancements: original dark color palette retained --- */\n        :root {\n            color-scheme: dark;\n        }\n\n        body {\n            background-color: #0b1220;\n            background-image:\n                linear-gradient(rgba(103, 232, 249, .018) 1px, transparent 1px),\n                linear-gradient(90deg, rgba(103, 232, 249, .018) 1px, transparent 1px),\n                radial-gradient(ellipse 800px 400px at 86% 0%, rgba(40, 86, 128, .16), transparent 68%);\n            background-size: 42px 42px, 42px 42px, auto;\n        }\n\n        main {\n            position: relative;\n        }\n\n        header {\n            position: relative;\n            isolation: isolate;\n            min-height: 134px;\n            margin-bottom: 8px;\n            padding: 21px 24px;\n            overflow: hidden;\n            border: 1px solid #293b55;\n            border-radius: 16px;\n            background: linear-gradient(115deg, #142034 3%, #111c2e 72%, #142034 100%);\n        }\n\n        header>div:first-child {\n            position: relative;\n            z-index: 2;\n            max-width: 64%;\n        }\n\n        header h1 {\n            letter-spacing: -.035em;\n        }\n\n        header #connection {\n            position: relative;\n            z-index: 3;\n            margin-left: auto;\n            align-self: flex-start;\n            white-space: nowrap;\n        }\n\n        header .muted {\n            line-height: 1.6;\n        }\n\n        #lastUpdated {\n            display: block;\n            margin-top: 7px;\n            font-size: 12px;\n            color: #9baec5;\n            font-variant-numeric: tabular-nums;\n        }\n\n        /* Dots accurately indicate connectivity status; only LIVE pulses */\n        .badge {\n            display: inline-flex;\n            align-items: center;\n            gap: 9px;\n            border: 1px solid rgba(180, 205, 238, .12);\n        }\n\n        .badge::before {\n            content: '';\n            flex: 0 0 auto;\n            width: 8px;\n            height: 8px;\n            border-radius: 50%;\n            background: #b5c4d5;\n        }\n\n        .badge.ready::before {\n            background: #76e5b1;\n            box-shadow: 0 0 0 4px rgba(118, 229, 177, .11);\n            animation: live-pulse 2s ease-in-out infinite;\n        }\n\n        .badge.WARNING::before {\n            background: #f9ce71;\n        }\n\n        .badge.CRITICAL::before {\n            background: #ff8585;\n        }\n\n        @keyframes live-pulse {\n\n            0%,\n            100% {\n                box-shadow: 0 0 0 3px rgba(118, 229, 177, .12);\n            }\n\n            50% {\n                box-shadow: 0 0 0 8px rgba(118, 229, 177, 0);\n            }\n        }\n\n        /* Sensor cards and compact indicator labels */\n        .grid .panel {\n            position: relative;\n            overflow: hidden;\n            transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease;\n        }\n\n        .grid .panel:hover {\n            transform: translateY(-4px);\n            border-color: #3c607a;\n            box-shadow: 0 14px 26px rgba(0, 0, 0, .23);\n        }\n\n        .grid .panel::after {\n            content: '';\n            position: absolute;\n            top: 0;\n            right: 0;\n            width: 90px;\n            height: 90px;\n            background: radial-gradient(circle, rgba(103, 232, 249, .065), transparent 70%);\n            pointer-events: none;\n        }\n\n        .sensor-title {\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n            gap: 8px;\n        }\n\n        .sensor-symbol {\n            display: grid;\n            place-items: center;\n            border: 1px solid #324a67;\n            background: #1c2b43;\n            width: 39px;\n            height: 39px;\n            border-radius: 11px;\n            font-size: 20px;\n        }\n\n        .grid .value {\n            font-size: 32px;\n            margin: 9px 0 7px;\n        }\n\n        .grid small[id$=\"Level\"] {\n            font-weight: 600;\n            font-size: 13px;\n        }\n\n        /* Station emphasis, without changing movement or actual location */\n        .station {\n            position: relative;\n            transition: background .25s ease, border-color .25s ease, box-shadow .25s ease, transform .25s ease;\n        }\n\n        .station.active {\n            box-shadow: 0 0 0 1px rgba(103, 232, 249, .4), 0 0 19px rgba(103, 232, 249, .16);\n            animation: station-pulse 3s ease-in-out infinite;\n            font-weight: 700;\n        }\n\n        .station.active::before {\n            content: '';\n            width: 6px;\n            height: 6px;\n            border-radius: 50%;\n            background: #67e8f9;\n            position: absolute;\n            top: 7px;\n            right: 9px;\n        }\n\n        @keyframes station-pulse {\n\n            0%,\n            100% {\n                box-shadow: 0 0 0 1px rgba(103, 232, 249, .3), 0 0 10px rgba(103, 232, 249, .09);\n            }\n\n            50% {\n                box-shadow: 0 0 0 1px rgba(103, 232, 249, .5), 0 0 23px rgba(103, 232, 249, .23);\n            }\n        }\n\n        /* Command buttons: original green/red/blue remain */\n        button {\n            transition: transform .15s ease, filter .15s ease, box-shadow .15s ease;\n            box-shadow: inset 0 1px 0 rgba(255, 255, 255, .08);\n            line-height: 1.25;\n        }\n\n        button:not(:disabled):hover {\n            transform: translateY(-2px);\n            filter: brightness(1.15);\n            box-shadow: 0 8px 18px rgba(0, 0, 0, .25);\n        }\n\n        button:not(:disabled):active {\n            transform: translateY(0);\n            filter: brightness(.98);\n        }\n\n        button:focus-visible {\n            outline: 2px solid #67e8f9;\n            outline-offset: 3px;\n        }\n\n        button:disabled {\n            filter: saturate(.8);\n            opacity: .48;\n            box-shadow: none;\n        }\n\n        #freshness {\n            font-variant-numeric: tabular-nums;\n        }\n\n        /* Discreet industrial lines and the decorative animated walking robot */\n        .robot-background {\n            position: absolute;\n            z-index: 1;\n            right: 174px;\n            top: 28px;\n            width: 222px;\n            height: 88px;\n            pointer-events: none;\n            user-select: none;\n            opacity: .90;\n        }\n\n        .robot-background::before {\n            content: '';\n            position: absolute;\n            inset: 0;\n            background: radial-gradient(ellipse at 50% 70%, rgba(103, 232, 249, .09), transparent 67%);\n        }\n\n        .robot-background .walking-trail {\n            position: absolute;\n            left: 0;\n            right: 0;\n            bottom: 9px;\n            height: 2px;\n            background: repeating-linear-gradient(90deg, rgba(103, 232, 249, .30) 0 13px, transparent 13px 25px);\n        }\n\n        .robot-background .mini-bot {\n            position: absolute;\n            left: 0;\n            bottom: 6px;\n            width: 70px;\n            height: 74px;\n            animation: mini-bot-stroll 10s linear infinite alternate;\n        }\n\n        .robot-background .mini-bot::after {\n            content: '';\n            position: absolute;\n            left: 15px;\n            right: 15px;\n            bottom: 0;\n            height: 5px;\n            border-radius: 50%;\n            background: rgba(56, 189, 248, .24);\n            filter: blur(2px);\n        }\n\n        .robot-background .mini-bot svg {\n            display: block;\n            width: 70px;\n            height: 72px;\n            filter: drop-shadow(0 3px 5px rgba(10, 20, 37, .36));\n            animation: mini-bot-bounce .42s ease-in-out infinite alternate;\n        }\n\n        .robot-background .left-leg,\n        .robot-background .right-leg,\n        .robot-background .left-arm,\n        .robot-background .right-arm {\n            transform-box: view-box;\n        }\n\n        .robot-background .left-leg {\n            transform-origin: 35px 57px;\n            animation: mini-bot-step .42s ease-in-out infinite alternate;\n        }\n\n        .robot-background .right-leg {\n            transform-origin: 51px 57px;\n            animation: mini-bot-step .42s ease-in-out infinite alternate-reverse;\n        }\n\n        .robot-background .left-arm {\n            transform-origin: 25px 39px;\n            animation: mini-bot-step .42s ease-in-out infinite alternate-reverse;\n        }\n\n        .robot-background .right-arm {\n            transform-origin: 61px 39px;\n            animation: mini-bot-step .42s ease-in-out infinite alternate;\n        }\n\n        .robot-background .sparkle {\n            position: absolute;\n            width: 4px;\n            height: 4px;\n            background: #67e8f9;\n            border-radius: 50%;\n            opacity: .5;\n            animation: mini-twinkle 2s ease-in-out infinite alternate;\n        }\n\n        .robot-background .sparkle.one {\n            left: 20%;\n            top: 20%;\n        }\n\n        .robot-background .sparkle.two {\n            right: 13%;\n            top: 37%;\n            animation-delay: .7s;\n        }\n\n        @keyframes mini-bot-stroll {\n            from {\n                left: 0;\n            }\n\n            to {\n                left: calc(100% - 70px);\n            }\n        }\n\n        @keyframes mini-bot-bounce {\n            from {\n                transform: translateY(0);\n            }\n\n            to {\n                transform: translateY(-2px);\n            }\n        }\n\n        @keyframes mini-bot-step {\n            from {\n                transform: rotate(16deg);\n            }\n\n            to {\n                transform: rotate(-16deg);\n            }\n        }\n\n        @keyframes mini-twinkle {\n            from {\n                opacity: .2;\n                transform: scale(.75);\n            }\n\n            to {\n                opacity: .65;\n                transform: scale(1.25);\n            }\n        }\n\n        @media(max-width:1050px) {\n            .robot-background {\n                right: 142px;\n                width: 165px;\n                opacity: .65;\n            }\n\n            header>div:first-child {\n                max-width: 66%;\n            }\n        }\n\n        @media(max-width:730px) {\n            header {\n                min-height: 146px;\n                padding: 18px;\n            }\n\n            header>div:first-child {\n                max-width: 100%;\n                width: 100%;\n            }\n\n            header #connection {\n                margin: 0;\n                align-self: center;\n            }\n\n            header h1 {\n                font-size: 24px\n            }\n\n            .robot-background {\n                right: 18px;\n                top: 21px;\n                width: 100px;\n                opacity: .25;\n            }\n\n            .grid {\n                grid-template-columns: repeat(2, minmax(0, 1fr));\n            }\n\n            .grid .panel {\n                padding: 14px\n            }\n\n            .grid .value {\n                font-size: 25px\n            }\n\n            .sensor-symbol {\n                width: 33px;\n                height: 33px;\n                font-size: 17px\n            }\n        }\n\n        @media(max-width:410px) {\n            header {\n                display: block;\n                padding-bottom: 14px\n            }\n\n            header #connection {\n                margin-top: 12px\n            }\n\n            .robot-background {\n                display: block;\n                right: 8px;\n                top: auto;\n                bottom: 12px;\n                width: 100px;\n                height: 80px;\n                opacity: .52\n            }\n\n            .grid {\n                grid-template-columns: repeat(2, minmax(0, 1fr));\n            }\n\n            .grid .panel {\n                padding: 12px\n            }\n\n            .grid .value {\n                font-size: 23px\n            }\n\n            .route {\n                display: grid;\n                grid-template-columns: 1fr 1fr\n            }\n        }\n\n        @media(prefers-reduced-motion:reduce) {\n\n            .robot-background .mini-bot,\n            .robot-background .mini-bot svg,\n            .robot-background .left-leg,\n            .robot-background .right-leg,\n            .robot-background .left-arm,\n            .robot-background .right-arm,\n            .robot-background .sparkle,\n            .badge.ready::before,\n            .station.active {\n                animation: none !important;\n            }\n\n            button,\n            .grid .panel,\n            .station {\n                transition: none !important;\n            }\n        }\n\n\n        /* Decorative appreciation sign carried by the walking robot: visual only */\n        .robot-background {\n            width: 312px;\n            height: 100px;\n            top: 18px;\n            right: 156px;\n            opacity: 1;\n        }\n\n        .robot-background .mini-bot {\n            width: 201px;\n            height: 74px;\n            bottom: 7px;\n            animation-name: mini-bot-stroll-sign;\n        }\n\n        .robot-background .mini-bot::after {\n            left: 15px;\n            right: auto;\n            width: 40px;\n        }\n\n        .robot-background .mini-bot svg {\n            position: absolute;\n            left: 0;\n            top: 0;\n        }\n\n        .robot-background .faten-sign {\n            position: absolute;\n            z-index: 2;\n            top: 20px;\n            left: 60px;\n            display: inline-flex;\n            justify-content: center;\n            align-items: center;\n            width: 138px;\n            height: 32px;\n            padding: 4px 8px;\n            border: 1px solid #80bee3;\n            border-radius: 8px;\n            color: #f9faff;\n            background: linear-gradient(145deg, #26405f, #1c3050);\n            box-shadow: 0 3px 12px rgba(8, 19, 35, .45), inset 0 1px 0 rgba(255, 255, 255, .1);\n            font-size: 12px;\n            font-weight: 750;\n            letter-spacing: .01em;\n            white-space: nowrap;\n            transform: rotate(-2deg);\n        }\n\n        .robot-background .faten-sign::before {\n            content: '';\n            position: absolute;\n            left: -7px;\n            top: 14px;\n            width: 7px;\n            height: 3px;\n            border-radius: 2px;\n            background: #9dbbe1;\n        }\n\n        @keyframes mini-bot-stroll-sign {\n            from {\n                left: 0\n            }\n\n            to {\n                left: calc(100% - 201px)\n            }\n        }\n\n        @media(max-width:1050px) and (min-width:731px) {\n            .robot-background {\n                width: 265px;\n                right: 135px;\n                opacity: .95;\n            }\n        }\n\n        @media(max-width:730px) {\n            header {\n                min-height: 188px;\n            }\n\n            .robot-background {\n                display: block;\n                width: 245px;\n                right: 12px;\n                top: auto;\n                bottom: 4px;\n                opacity: .75;\n                height: 94px;\n            }\n\n            header>div:first-child {\n                z-index: 2;\n            }\n        }\n\n        @media(max-width:410px) {\n            header {\n                padding-bottom: 80px;\n            }\n\n            .robot-background {\n                width: 238px;\n                right: 6px;\n                top: auto;\n                bottom: 1px;\n                height: 87px;\n                opacity: .92;\n            }\n        }\n\n        @media(prefers-reduced-motion:reduce) {\n            .robot-background .mini-bot {\n                animation: none !important;\n            }\n        }\n    </style>\n</head>\n\n<body>\n    <main>\n        <header>\n            <div>\n                <small>SMART INDUSTRIAL INSPECTION ROBOT / Nuha, Joud, Dan, Latifah, Ashwaq</small>\n                <h1>Smart Robot Control Center</h1>\n                <div class=\"muted\">Live monitoring &amp; operator commands</div>\n                <small id=\"lastUpdated\" aria-live=\"off\">Last sensor update: waiting for data</small>\n            </div>\n            <!-- Walking robot is decorative only. The real station marker is #botMarker. -->\n            <div class=\"robot-background\" aria-hidden=\"true\">\n                <div class=\"walking-trail\"></div>\n                <span class=\"sparkle one\"></span><span class=\"sparkle two\"></span>\n                <div class=\"mini-bot\">\n                    <svg viewBox=\"0 0 86 86\" xmlns=\"http://www.w3.org/2000/svg\" focusable=\"false\">\n                        <g class=\"left-arm\">\n                            <path d=\"M24 40 L15 49\" fill=\"none\" stroke=\"#899ed1\" stroke-width=\"7\"\n                                stroke-linecap=\"round\" />\n                            <circle cx=\"14\" cy=\"50\" r=\"4\" fill=\"#a7b6dc\" />\n                        </g>\n                        <g class=\"right-arm\">\n                            <path d=\"M62 40 L71 49\" fill=\"none\" stroke=\"#899ed1\" stroke-width=\"7\"\n                                stroke-linecap=\"round\" />\n                            <circle cx=\"72\" cy=\"50\" r=\"4\" fill=\"#a7b6dc\" />\n                        </g>\n                        <g class=\"left-leg\">\n                            <path d=\"M35 57 L34 68 L28 73\" fill=\"none\" stroke=\"#6a86c6\" stroke-width=\"7\"\n                                stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n                        </g>\n                        <g class=\"right-leg\">\n                            <path d=\"M51 57 L52 68 L58 73\" fill=\"none\" stroke=\"#6a86c6\" stroke-width=\"7\"\n                                stroke-linecap=\"round\" stroke-linejoin=\"round\" />\n                        </g>\n                        <path d=\"M43 17 V11\" fill=\"none\" stroke=\"#8c85cb\" stroke-width=\"3.5\" stroke-linecap=\"round\" />\n                        <circle cx=\"43\" cy=\"9\" r=\"4\" fill=\"#a995dd\" />\n                        <rect x=\"22\" y=\"17\" width=\"42\" height=\"43\" rx=\"15\" fill=\"#abc7f1\" stroke=\"#7497d7\"\n                            stroke-width=\"2\" />\n                        <rect x=\"27\" y=\"24\" width=\"32\" height=\"25\" rx=\"10\" fill=\"#f7fbff\" />\n                        <circle cx=\"37\" cy=\"35\" r=\"3.5\" fill=\"#6688cb\" />\n                        <circle cx=\"49\" cy=\"35\" r=\"3.5\" fill=\"#6688cb\" />\n                        <path d=\"M39 42 Q43 45 47 42\" fill=\"none\" stroke=\"#8392cc\" stroke-width=\"2\"\n                            stroke-linecap=\"round\" />\n                        <rect x=\"37\" y=\"53\" width=\"12\" height=\"3\" rx=\"1.5\" fill=\"#8f9fd3\" />\n                    </svg>\n                    <span class=\"faten-sign\" aria-label=\"With love for Dr. Faten\">❤️ Dr. Faten ❤️</span>\n                </div>\n            </div>\n\n            <div id=\"connection\" class=\"badge\">Waiting for data</div>\n        </header>\n\n        <div class=\"grid\">\n            <div class=\"panel\">\n                <div class=\"sensor-title\">\n                    <small>Temperature</small><span class=\"sensor-symbol\" aria-hidden=\"true\">🌡️</span>\n                </div>\n                <div class=\"value\" id=\"temp\">—</div>\n                <small id=\"tempLevel\"></small>\n            </div>\n            <div class=\"panel\">\n                <div class=\"sensor-title\">\n                    <small>Gas level</small><span class=\"sensor-symbol\" aria-hidden=\"true\">◈</span>\n                </div>\n                <div class=\"value\" id=\"gas\">—</div>\n                <small id=\"gasLevel\"></small>\n            </div>\n            <div class=\"panel\">\n                <div class=\"sensor-title\"><small>Battery</small><span class=\"sensor-symbol\" aria-hidden=\"true\">⚡</span>\n                </div>\n                <div class=\"value\" id=\"battery\">—</div>\n                <small id=\"batteryLevel\"></small>\n            </div>\n            <div class=\"panel\">\n                <div class=\"sensor-title\"><small>Obstacle</small><span class=\"sensor-symbol\" aria-hidden=\"true\">⛔</span>\n                </div>\n                <div class=\"value\" id=\"obstacle\">—</div>\n                <small id=\"obstacleLevel\">⚪ UNKNOWN</small>\n            </div>\n        </div>\n\n        <section class=\"panel\">\n            <h2>Robot location &amp; state</h2>\n            <div class=\"track-wrap\">\n                <svg class=\"track-svg\" viewBox=\"0 0 800 95\">\n                    <line x1=\"100\" y1=\"52\" x2=\"700\" y2=\"52\" stroke=\"#334a6b\" stroke-width=\"5\" stroke-linecap=\"round\" />\n                    <circle cx=\"100\" cy=\"52\" r=\"15\" fill=\"#132238\" stroke=\"#67e8f9\" stroke-width=\"2\" />\n                    <text x=\"100\" y=\"57\" text-anchor=\"middle\" fill=\"#e7edf7\" font-size=\"13\" font-weight=\"bold\">A</text>\n                    <text x=\"100\" y=\"24\" text-anchor=\"middle\" fill=\"#9baec5\" font-size=\"11\">Charging Dock</text>\n\n                    <circle cx=\"300\" cy=\"52\" r=\"15\" fill=\"#132238\" stroke=\"#67e8f9\" stroke-width=\"2\" />\n                    <text x=\"300\" y=\"57\" text-anchor=\"middle\" fill=\"#e7edf7\" font-size=\"13\" font-weight=\"bold\">B</text>\n                    <text x=\"300\" y=\"24\" text-anchor=\"middle\" fill=\"#9baec5\" font-size=\"11\">Equipment Area</text>\n\n                    <circle cx=\"500\" cy=\"52\" r=\"15\" fill=\"#132238\" stroke=\"#67e8f9\" stroke-width=\"2\" />\n                    <text x=\"500\" y=\"57\" text-anchor=\"middle\" fill=\"#e7edf7\" font-size=\"13\" font-weight=\"bold\">C</text>\n                    <text x=\"500\" y=\"24\" text-anchor=\"middle\" fill=\"#9baec5\" font-size=\"11\">Pipeline Area</text>\n\n                    <circle cx=\"700\" cy=\"52\" r=\"15\" fill=\"#132238\" stroke=\"#67e8f9\" stroke-width=\"2\" />\n                    <text x=\"700\" y=\"57\" text-anchor=\"middle\" fill=\"#e7edf7\" font-size=\"13\" font-weight=\"bold\">D</text>\n                    <text x=\"700\" y=\"24\" text-anchor=\"middle\" fill=\"#9baec5\" font-size=\"11\">Storage Area</text>\n\n                    <g id=\"botMarker\" visibility=\"hidden\" transform=\"translate(100, 52)\">\n                        <rect x=\"-11\" y=\"-9\" width=\"22\" height=\"18\" rx=\"5\" fill=\"#38bdf8\" stroke=\"#0b1220\"\n                            stroke-width=\"2\" />\n                        <circle cx=\"-4\" cy=\"-1\" r=\"2\" fill=\"#0b1220\" />\n                        <circle cx=\"4\" cy=\"-1\" r=\"2\" fill=\"#0b1220\" />\n                    </g>\n                </svg>\n            </div>\n\n            <div class=\"route\" id=\"route\">\n                <div class=\"station\">Station A</div>\n                <div class=\"station\">Station B</div>\n                <div class=\"station\">Station C</div>\n                <div class=\"station\">Station D</div>\n            </div>\n\n            <p id=\"locationNote\" class=\"muted\">Location not confirmed</p>\n            <div class=\"value\" id=\"state\">UNKNOWN</div>\n            <div id=\"status\" class=\"muted\">Waiting for robot data</div>\n            <p>Overall safety: <b id=\"safety\">UNKNOWN</b></p>\n            <small id=\"freshness\">No readings yet</small>\n        </section>\n\n        <div class=\"pair\">\n            <section class=\"panel\">\n                <h2>Operator commands</h2>\n                <div class=\"buttons\">\n                    <button data-c=\"GO\" disabled>GO</button>\n                    <button data-c=\"STOP\" disabled>STOP</button>\n                    <button data-c=\"HOME\" disabled>RETURN HOME</button>\n                    <button data-c=\"RESET\" disabled>RESET</button>\n                </div>\n                <p id=\"send\" aria-live=\"polite\" class=\"muted\">Ready for operator command</p>\n                <p>Last command: <b id=\"last\">—</b></p>\n                <p id=\"result\" class=\"muted\">No command feedback</p>\n                <small id=\"commandTime\"></small>\n            </section>\n\n            <section class=\"panel\">\n                <h2>Active safety alerts</h2>\n                <div id=\"alerts\">Waiting for data</div>\n                <p class=\"muted\" id=\"event\"></p>\n            </section>\n        </div>\n    </main>\n\n    <script>\n        const $ = id => document.getElementById(id);\n    const put = (id, v) => { $(id).textContent = v ?? '—'; };\n    const statusIcons = { NORMAL:'🟢', WARNING:'🟠', CRITICAL:'🔴', UNKNOWN:'⚪' };\n    const level = (id, v) => { $(id).textContent = `${statusIcons[v] || '⚪'} ${v}`; $(id).className = v; };\n    const buttons = [...document.querySelectorAll('button[data-c]')];\n    const stationCoords = {'Station A':[100,52], 'Station B':[300,52], 'Station C':[500,52], 'Station D':[700,52]};\n    // Keep the configured HTTP root, with or without a trailing slash.\n    const api = window.location.pathname.replace(/\\/+$/, '');\n    let ready = false, latest = null, pending = null;\n    const feedbackTimeout = 15000;\n\n    function controls() {\n      buttons.forEach(b => {\n        const stop = b.dataset.c === 'STOP';\n        b.disabled = stop ? pending?.command === 'STOP' : !ready || !!pending;\n      });\n    }\n    function fmt(v, s = '') { return v == null ? '—' : v + s; }\n    function sendStatus(message, kind = 'muted') {\n      put('send', message); $('send').className = kind;\n    }\n    function finish(request, message, kind) {\n      if (pending !== request) return;\n      clearTimeout(request.timer);\n      pending = null;\n      sendStatus(message, kind);\n      controls();\n    }\n    function reconcile() {\n      const q = pending, d = latest;\n      if (!q || !q.queued || !d || d.stateStale !== false || d.ready !== true) return;\n      if (!q.commandId || d.commandId !== q.commandId || d.lastCommand !== q.command || !d.commandResult) return;\n      const result = String(d.commandResult);\n      const kind = result.startsWith('ACCEPTED') ? 'NORMAL' : result.startsWith('REJECTED') ? 'CRITICAL' : 'WARNING';\n      finish(q, q.command + ' — ' + result, kind);\n    }\n    function paint(d) {\n      latest = d;\n      ready = d.ready === true && d.robotSensorFresh !== false;\n      controls();\n      put('connection', ready ? 'LIVE DATA' : d.hasData ? 'STALE DATA — check MQTT / sensors' : 'WAITING FOR MQTT');\n      $('connection').className = 'badge ' + (ready ? 'ready' : 'WARNING');\n      const sensorKnown = ready && d.telemetryStale !== true;\n      const t = sensorKnown ? d.temperature : null, g = sensorKnown ? d.gas : null;\n      const b = sensorKnown ? d.battery : null, o = sensorKnown ? d.obstacle : null;\n      put('temp', fmt(t, ' °C')); put('gas', fmt(g)); put('battery', fmt(b, '%'));\n      put('obstacle', o == null ? '—' : o ? 'Detected' : 'Clear');\n      level('obstacleLevel', o == null ? 'UNKNOWN' : o ? 'WARNING' : 'NORMAL');\n      level('tempLevel', t == null ? 'UNKNOWN' : t > 65 ? 'CRITICAL' : t > 50 ? 'WARNING' : 'NORMAL');\n      level('gasLevel', g == null ? 'UNKNOWN' : g >= 70 ? 'CRITICAL' : g >= 50 ? 'WARNING' : 'NORMAL');\n      level('batteryLevel', b == null ? 'UNKNOWN' : b <= 20 ? 'CRITICAL' : b <= 30 ? 'WARNING' : 'NORMAL');\n      const coords = ready ? stationCoords[d.location] : null;\n      put('state', ready ? d.robotState : 'UNKNOWN');\n      put('status', ready ? d.statusText : d.hasData ? 'Current state unconfirmed — last reported: ' + (d.robotState || 'UNKNOWN') : 'Waiting for robot data');\n      level('safety', ready ? d.overallSafety || 'UNKNOWN' : d.overallSafety === 'CRITICAL' ? 'CRITICAL' : 'UNKNOWN');\n      if (!ready && d.overallSafety === 'CRITICAL') put('safety', '🔴 CRITICAL — last known');\n      put('freshness', 'Sensor data age: ' + fmt(d.sensorDataAgeSeconds, ' s') + (d.robotSensorFresh === false ? ' · Robot sensor data stale' : ''));\n      put('lastUpdated', d.sensorDataAgeSeconds == null ? 'Last sensor update: waiting for data' : 'Last sensor update: ' + d.sensorDataAgeSeconds + 's ago');\n      document.querySelectorAll('.station').forEach(e => e.classList.toggle('active', !!coords && e.textContent === d.location));\n      $('botMarker').setAttribute('visibility', coords ? 'visible' : 'hidden');\n      if (coords) $('botMarker').setAttribute('transform', `translate(${coords[0]}, ${coords[1]})`);\n      put('locationNote', coords ? 'Last confirmed station: ' + d.location : 'Location not confirmed — waiting for fresh data');\n      put('last', d.lastCommand || '—');\n      put('result', d.commandResult || 'No command feedback');\n      $('result').className = d.commandResult?.startsWith('ACCEPTED') ? 'NORMAL' : d.commandResult?.startsWith('REJECTED') ? 'CRITICAL' : d.commandResult?.startsWith('IGNORED') ? 'WARNING' : 'muted';\n      put('commandTime', d.commandTime ? new Date(d.commandTime).toLocaleString('en-GB') : '');\n      $('alerts').replaceChildren();\n      const alerts = Array.isArray(d.activeAlerts) ? d.activeAlerts : [];\n      if (!alerts.length) put('alerts', ready ? 'No active alerts' : 'Waiting for fresh data');\n      if (!ready && alerts.length) {\n        const label = document.createElement('p'); label.className = 'muted';\n        label.textContent = 'Last known alerts — current status unconfirmed'; $('alerts').append(label);\n      }\n      for (const a of alerts) {\n        const el = document.createElement('div'); el.className = 'alert ' + a.severity;\n        const original = a.text || a.message || a.type;\n        // Keep detection station and readings; label the last confirmed robot station separately.\n        const stationLabel = ' — ' + a.station + ' — ';\n        const labeled = a.station ? original.replace(stationLabel, ' — Detected at ' + a.station + ' — ') : original;\n        el.textContent = labeled + (coords ? ' — Last confirmed robot station: ' + d.location : ' — Current location unconfirmed');\n        $('alerts').append(el);\n      }\n      put('event', d.lastAlertEvent ? 'Last event: ' + (d.lastAlertEvent.text || d.lastAlertEvent.message || d.lastAlertEvent.type) : '');\n      reconcile();\n    }\n    function offline() {\n      paint({ready:false, hasData:!!latest?.hasData, robotState:latest?.robotState, overallSafety:latest?.overallSafety, activeAlerts:latest?.activeAlerts, lastAlertEvent:latest?.lastAlertEvent, lastCommand:latest?.lastCommand, commandResult:latest?.commandResult, commandTime:latest?.commandTime});\n      put('connection', 'DASHBOARD OFFLINE'); $('connection').className = 'badge CRITICAL';\n      put('lastUpdated', 'Last sensor update: unavailable');\n    }\n    async function refresh() {\n      try {\n        const r = await fetch(api + '/data', {cache:'no-store', signal:AbortSignal.timeout(5000)});\n        if (!r.ok) throw Error('HTTP ' + r.status);\n        paint(await r.json());\n      } catch (e) { offline(); }\n      finally { setTimeout(refresh, 1000); }\n    }\n    buttons.forEach(b => b.addEventListener('click', async () => {\n      const command = b.dataset.c;\n      if (command !== 'STOP' && (!ready || pending)) return;\n      if (pending?.command === 'STOP') return;\n      if (pending) clearTimeout(pending.timer); // STOP may supersede a pending UI request.\n      const q = {command, commandId:null, queued:false, timer:null};\n      pending = q; controls(); sendStatus('Sending ' + command + '…');\n      q.timer = setTimeout(() => finish(q, command + ' — no new robot feedback received; check last command and connection', 'WARNING'), feedbackTimeout);\n      try {\n        const r = await fetch(api + '/command', {method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({command}),signal:AbortSignal.timeout(5000)});\n        const d = await r.json();\n        if (pending !== q) return;\n        if (r.status !== 202) { finish(q, d.message || 'Command request refused (HTTP ' + r.status + ')', 'CRITICAL'); return; }\n        q.commandId = d.commandId;\n      q.queued = true;\n        sendStatus(command + ' queued — waiting for new robot feedback');\n        reconcile();\n      } catch(e) { finish(q, command + ' — request not confirmed; check Node-RED and last command', 'WARNING'); }\n    }));\n    refresh();\n    </script>\n</body>\n\n</html>",
+    "output": "str",
+    "x": 370,
+    "y": 240,
+    "wires": [
+      [
+        "d400000000000007"
+      ]
+    ]
   },
   {
     "id": "d400000000000007",
     "type": "http response",
     "z": "d400000000000001",
+    "g": "a29b7bfd9f8f0c6e",
     "name": "Page response",
-    "x": 640,
-    "y": 200,
-    "wires": [],
     "statusCode": "",
     "headers": {
       "Content-Type": "text/html; charset=utf-8"
-    }
+    },
+    "x": 620,
+    "y": 240,
+    "wires": []
   },
   {
     "id": "d400000000000008",
     "type": "http in",
     "z": "d400000000000001",
+    "g": "72297f9129ff55c8",
     "name": "Read live data",
-    "x": 160,
-    "y": 280,
+    "url": "/robot-dashboard/data",
+    "method": "get",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 130,
+    "y": 380,
     "wires": [
       [
         "d400000000000009"
       ]
-    ],
-    "url": "/robot-dashboard/data",
-    "method": "get",
-    "upload": false,
-    "swaggerDoc": ""
+    ]
   },
   {
     "id": "d400000000000009",
     "type": "function",
     "z": "d400000000000001",
+    "g": "72297f9129ff55c8",
     "name": "Return latest snapshot",
-    "x": 390,
-    "y": 280,
-    "wires": [
-      [
-        "d40000000000000a"
-      ]
-    ],
     "func": "msg.payload=flow.get(\"dashboardSnapshot\") || {ready:false,hasData:false,robotState:\"UNKNOWN\",overallSafety:\"UNKNOWN\",statusText:\"Waiting for MQTT\",activeAlerts:[]}; msg.headers={\"Cache-Control\":\"no-store\"}; return msg;",
     "outputs": 1,
     "noerr": 0,
     "initialize": "",
     "finalize": "",
-    "libs": []
+    "libs": [],
+    "x": 360,
+    "y": 380,
+    "wires": [
+      [
+        "d40000000000000a"
+      ]
+    ]
   },
   {
     "id": "d40000000000000a",
     "type": "http response",
     "z": "d400000000000001",
+    "g": "72297f9129ff55c8",
     "name": "JSON response",
-    "x": 640,
-    "y": 280,
-    "wires": [],
     "statusCode": "",
     "headers": {
       "Content-Type": "application/json"
-    }
+    },
+    "x": 610,
+    "y": 380,
+    "wires": []
   },
   {
     "id": "d40000000000000b",
     "type": "http in",
     "z": "d400000000000001",
+    "g": "b0e4255ad098769a",
     "name": "Operator command",
-    "x": 160,
-    "y": 360,
+    "url": "/robot-dashboard/command",
+    "method": "post",
+    "upload": false,
+    "swaggerDoc": "",
+    "x": 150,
+    "y": 560,
     "wires": [
       [
         "d40000000000000c"
       ]
-    ],
-    "url": "/robot-dashboard/command",
-    "method": "post",
-    "upload": false,
-    "swaggerDoc": ""
+    ]
   },
   {
     "id": "d40000000000000c",
     "type": "function",
     "z": "d400000000000001",
+    "g": "b0e4255ad098769a",
     "name": "Validate and publish command",
-    "x": 400,
-    "y": 360,
+    "func": "const c = msg.payload && msg.payload.command;\nif (![\"GO\", \"STOP\", \"HOME\", \"RESET\"].includes(c)) {\n    msg.statusCode = 400; msg.payload = {message: \"Invalid command\"}; return [null, msg];\n}\nconst d = flow.get(\"dashboardSnapshot\");\nif (c !== \"STOP\" && (!d || !d.ready || d.robotSensorFresh === false)) {\n    msg.statusCode = 409; msg.payload = {message: \"Waiting for fresh robot data\"}; return [null, msg];\n}\nconst issuedAt = Math.max(Date.now(), (global.get(\"lastIssuedAtV5\") || 0) + 1);\nglobal.set(\"lastIssuedAtV5\", issuedAt);\nconst commandId = \"cmd-\" + issuedAt + \"-\" + msg._msgid;\nconst packet = {command: c, commandId: commandId, issuedAt: issuedAt};\nmsg.statusCode = 202;\nmsg.payload = {message: c + \" queued for MQTT; wait for robot feedback\", commandId: commandId};\nreturn [{payload: packet}, msg];",
+    "outputs": 2,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 430,
+    "y": 560,
     "wires": [
       [
         "d40000000000000d"
@@ -2005,18 +2120,13 @@
       [
         "d40000000000000e"
       ]
-    ],
-    "func": "let c=msg.payload && msg.payload.command; if (![\"GO\",\"STOP\",\"HOME\",\"RESET\"].includes(c)){msg.statusCode=400;msg.payload={message:\"Invalid command\"};return [null,msg];} const d=flow.get(\"dashboardSnapshot\");if(c!==\"STOP\" && (!d || !d.ready)){msg.statusCode=409;msg.payload={message:\"Waiting for fresh robot data\"};return [null,msg];} msg.statusCode=202;msg.payload={message:c+\" queued for MQTT; wait for robot feedback\"};return [{payload:c},msg];",
-    "outputs": 2,
-    "noerr": 0,
-    "initialize": "",
-    "finalize": "",
-    "libs": []
+    ]
   },
   {
     "id": "d40000000000000d",
     "type": "mqtt out",
     "z": "d400000000000001",
+    "g": "b0e4255ad098769a",
     "name": "Publish dashboard command",
     "topic": "industrial/inspection_demo/control",
     "qos": "1",
@@ -2027,21 +2137,43 @@
     "correl": "",
     "expiry": "",
     "broker": "e570f9d1ea95fb02",
-    "x": 710,
-    "y": 340,
+    "x": 760,
+    "y": 520,
     "wires": []
   },
   {
     "id": "d40000000000000e",
     "type": "http response",
     "z": "d400000000000001",
+    "g": "b0e4255ad098769a",
     "name": "Command request response",
-    "x": 720,
-    "y": 400,
-    "wires": [],
     "statusCode": "",
     "headers": {
       "Content-Type": "application/json"
-    }
+    },
+    "x": 760,
+    "y": 600,
+    "wires": []
+  },
+  {
+    "id": "d500000000000001",
+    "type": "function",
+    "z": "1954cb64d28e5371",
+    "g": "281df0ff7642f3ca",
+    "name": "Stamp Operator Command",
+    "func": "const c = msg.payload;\nif (![\"GO\", \"STOP\", \"HOME\", \"RESET\"].includes(c)) return null;\nconst issuedAt = Math.max(Date.now(), (global.get(\"lastIssuedAtV5\") || 0) + 1);\nglobal.set(\"lastIssuedAtV5\", issuedAt);\nconst commandId = \"cmd-\" + issuedAt + \"-\" + msg._msgid;\nconst packet = {command: c, commandId: commandId, issuedAt: issuedAt};\nmsg.payload = packet;\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 1340,
+    "y": 260,
+    "wires": [
+      [
+        "9a2e465cb47f8190"
+      ]
+    ]
   }
 ]
