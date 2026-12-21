@@ -4,18 +4,16 @@ A team IoT project that simulates a robot traveling between four inspection stat
 
 ## Dashboard
 
-![Smart Robot Control Center showing the robot inspecting Station B](dashboard.jpg)
-
 Monitor temperature, gas, obstacle status, battery level, and robot location. The dashboard supports **Go**, **Stop**, **Return Home**, and **Reset** and displays how the robot responds. The simulator prioritizes emergency halt, then low-battery return, then obstacle handling, then operator commands.
 
 ## Run locally
 
-1. Start a local MQTT broker such as Mosquitto on port 1883 and start Node-RED on the same machine.
-2. In Node-RED, choose **Import**, select [flows.json](flows.json), import all four tabs, and click **Deploy**.
-3. Open http://localhost:1880/robot-dashboard and click **Go** when the dashboard shows fresh sensor readings and safe conditions.
+1. Start a local MQTT broker such as Mosquitto on port 1883.
+2. Download [flows.json](flows.json). From the folder containing it, run `node-red -p 1881 -u "$HOME/.node-red-robot-github" "$PWD/flows.json"` to load it in a separate Node-RED session.
+3. Open `http://127.0.0.1:1881/robot-dashboard` in your browser. Click **Go** when the dashboard shows fresh sensor readings and safe conditions.
 4. In the Sensors & Safety Checks tab, trigger the **Warning Sensor Test** or **Critical Gas Test** to see an alert and check the robot's response.
 
-The flow uses standard Node-RED nodes and the MQTT broker at `127.0.0.1:1883`. The dashboard uses built-in HTTP and Template nodes.
+This repository uses the final standalone Node-RED dashboard export. The flow uses standard Node-RED nodes and the MQTT broker at `127.0.0.1:1883`. The dashboard uses built-in HTTP and Template nodes.
 
 ## Flow tabs
 
